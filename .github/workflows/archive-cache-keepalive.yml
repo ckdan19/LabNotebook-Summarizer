@@ -16,8 +16,8 @@ name: archive-cache-keepalive
 # never more than ~3.5 days stale when either job looks for it.
 on:
   schedule:
-    # Thursday 15:00 UTC — mid-way between the Monday 15:00 UTC weekly runs.
-    - cron: "0 15 * * 4"
+    # Thursday 15:41 UTC — mid-way between the Monday 15:17 UTC weekly runs.
+    - cron: "41 15 * * 4"
   workflow_dispatch:
 
 permissions:
