@@ -2,11 +2,11 @@ name: weekly-lab-digest
 
 on:
   schedule:
-    # 15:00 UTC Mondays = 08:00 America/Los_Angeles during PDT, 07:00 during PST.
+    # 15:17 UTC Mondays = 08:17 America/Los_Angeles during PDT, 07:17 during PST.
     # GitHub cron is UTC-only and has no DST, so this drifts an hour in winter.
     # Scheduled runs can also be delayed or skipped under load — see the digest
     # step's note on why that is safe here.
-    - cron: "0 15 * * 1"
+    - cron: "17 15 * * 1"
   workflow_dispatch:
     inputs:
       days:

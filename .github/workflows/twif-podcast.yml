@@ -12,9 +12,11 @@ name: twif-podcast
 # publish_digest.py, once per language, then commit podcast/episodes.json.
 on:
   schedule:
-    # 15:00 UTC Wednesdays = 08:00 America/Los_Angeles during PDT, 07:00 during PST.
-    # The weekly digest runs Monday at the same hour, so its digest is two days old.
-    - cron: "0 15 * * 3"
+    # 15:23 UTC Wednesdays = 08:23 America/Los_Angeles during PDT, 07:23 during PST.
+    # The weekly digest runs Monday at 15:17 UTC, so its digest is two days old.
+    # Minutes are off the hour on purpose: GitHub delays or drops scheduled runs
+    # most at :00, when everyone's crons fire at once.
+    - cron: "23 15 * * 3"
   workflow_dispatch:
     inputs:
       status:

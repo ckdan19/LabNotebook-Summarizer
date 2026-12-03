@@ -2,8 +2,8 @@ name: daily-literature-post
 
 on:
   schedule:
-    # GitHub cron is UTC-only. 16:00 UTC = 09:00 America/Los_Angeles during PDT,
-    # 08:00 during PST. Exact timing matters much less here than for the weekly
+    # GitHub cron is UTC-only. 16:07 UTC = 09:07 America/Los_Angeles during PDT,
+    # 08:07 during PST. Exact timing matters much less here than for the weekly
     # job: the skill fetches a multi-day window and de-duplicates on
     # connected_urls, so a run delayed by a day or two catches up on its own.
     #
@@ -12,7 +12,7 @@ on:
     # they never appear in any later window. The 2026-08-25..2026-09-01 outage
     # was 8 days against a 3-day window, so Aug 25-28 were never evaluated.
     # That is what the `days` input below is for — see it for how to catch up.
-    - cron: "0 16 * * *"
+    - cron: "7 16 * * *"
   workflow_dispatch:
     inputs:
       days:
