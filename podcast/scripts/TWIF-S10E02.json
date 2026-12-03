@@ -1,0 +1,390 @@
+{
+  "episode_title": "Sea Star Fingerprints and Honest Negatives",
+  "description": "Steven Roberts finds a consistent Vibrio pectenicida read fingerprint across public sea star sequencing data, learns that coral methylation behaves like a stable colony trait, and narrows a sea louse and salmon protein screen to two candidates after reporting a candid negative result. On the oyster side, Hazel Abrahamson runs the lethal heat challenge in a priming experiment, and Ariana Huffmyer's notebook reports a Westcott outplant check and a careful Sequim Bay growth analysis.",
+  "show_notes": [
+    "Screening public sea star sequencing data for a Vibrio pectenicida fingerprint, with a perfect hit rate in an in-lab challenge dataset (Steven Roberts, Tumbling Oysters; connects to Grace Crandall's earlier qPCR assay)",
+    "Variance partitioning of a year of coral methylation, expression, and physiology in three Moorea species, plus sample-identity checks that found mislabels and clonemates (Steven Roberts, Tumbling Oysters)",
+    "Reproducing a rank-35 tensor decomposition on the coral timeseries and finding it never converged; a stable rank of 2 to 3 reveals a site component (Steven Roberts, Tumbling Oysters)",
+    "Sea louse and Atlantic salmon protein co-folding, round 1 negative result and round 2 narrowing to two Kunitz-domain candidates (Steven Roberts, Tumbling Oysters)",
+    "Second exposure, a lethal 44 degrees Celsius challenge, in the sublethal and lethal heat priming experiment in oysters (Hazel Abrahamson, Genefish)",
+    "Outplant check on repeat thermal-priming oyster seed at Westcott Shellfish, done by Emily Carrington's team (Ariana Huffmyer's notebook)",
+    "Sequim Bay hardening project growth analysis by Maddy, Noah, and Eliza (Ariana Huffmyer's notebook)",
+    "Tank room mortality checks and a water chemistry trial tank with worrying readings (Jesse Lowe, Genefish)",
+    "December 2026 goals post (Ariana Huffmyer's notebook)"
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Picture this. Somewhere in the public archive of sea star sequencing data, a pathogen has been leaving a fingerprint. Run after run, the same ratio keeps turning up, including in datasets nobody had flagged."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And when they checked it against animals they had infected on purpose in the lab, every single exposed animal lit up, while the controls stayed near background. That's a satisfying result."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "It really is. Welcome to This Week in F-T-R, season ten, episode two, the show where we dig through the Roberts Lab's open notebooks from the past week. I'm Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And I'm Theo. A slightly quieter week: three of our seven notebook sources had activity. But what came in is meaty. We've got sea stars, corals, sea lice, and plenty of heat-stressed oysters."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Let's start with that cold open. Steven Roberts screened essentially every sea star sequencing run in the Sequence Read Archive, the big public repository run by the National Center for Biotechnology Information, for Vibrio pectenicida. That's the bacterium recently implicated in sea star wasting disease."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Essentially every run? How do you do that without downloading a mountain of raw reads?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The trick is that the archive already has per-run read classifications from a tool called STAT. So instead of re-analyzing everything, Steven used those existing classifications and looked at the ratio of Vibrio pectenicida reads to all Vibrio reads."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And that ratio is the fingerprint."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Right. In datasets already known to be positive, it sat consistently around 0.74. Then the same signature showed up in runs that had never been flagged, including a second host species: a Pisaster whole genome sequencing dataset from the California Academy of Sciences."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "I'll speculate a little on why a ratio is clever. Raw read counts swing with sequencing depth and how much bacterial material made it into the library. A ratio within the Vibrio genus might hold steadier across very different datasets. That's my reading, not something the post says."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Fair. And the cleanest validation came from home: an in-lab sea star wasting challenge RNA sequencing dataset. Every experimentally exposed animal was positive, and the controls stayed near background."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's the result I'd want before trusting the hits in the public data. So what's next?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Mapping the strongest-signal runs against the reference genome for the strain called F-H-C-F-3. The literature connection makes that step make sense. A microbe profile by Blackwood and colleagues notes that F-H-C-F-3 is the strain implicated in sea star wasting, while a different strain causes mortality in scallop larvae through a distinct toxin."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So species-level detection is only half the story. You want to know which strain you're looking at."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exactly. Another paper, McCracken and colleagues, profiled wild sunflower sea stars, Pycnopodia helianthoides, during an outbreak in southeast Alaska. They detected Vibrio pectenicida in some diseased animals, but it was too rare for detailed analysis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Which is the detection problem a more sensitive fingerprint might help with. The digest is careful here, though: none of these papers directly tests archive-wide computational screening."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Good caveat. There's also a nice lab thread. Back in October, Grace Crandall ran a quantitative P C R assay targeting Vibrio pectenicida in eelgrass swab DNA collected at Friday Harbor Labs this year. So there's wet-lab surveillance and now a computational screen aimed at the same pathogen."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Two very different tools pointed at one bug. I like that."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Okay, from sea stars to corals. Steven also posted two big analyses of a year-long timeseries from Moorea covering three coral species: Acropora pulchra, Porites evermanni, and Pocillopora tuahiniensis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "This is the dataset with methylation, gene expression, and physiology all measured over a year, right?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's the one. The first post asks what shapes each layer, using variance partitioning. For methylated genes, colony explained 30 to 43 percent of the variance, and time explained only 2 to 5 percent."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So methylation barely moves with the seasons. It behaves more like a stable feature of each colony."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Yes. Expression and physiology, by contrast, mostly track the season."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Here's the question I'd expect from listeners: if methylation is stable and expression is seasonal, are they connected at all?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's the twist. At first there appeared to be a within-colony coupling between methylation and expression. On closer inspection, it was a sample-wide confound tied to library and tissue composition, not gene-specific regulation."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's an easy trap to fall into. If one sample has a slightly different tissue mix, every measurement from it shifts together, and that can look like coordination."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And the literature backs this up. Xu and colleagues worked in the sea anemone Nematostella vectensis and found that experimentally removing DNA methylation had minimal effect on gene expression. Instead, it caused spurious transcription driven by transposable elements."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So in at least one cnidarian, gene body methylation looks less like an expression dial and more like a guard against stray transcription."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And Barno and colleagues found, in Pocillopora verrucosa challenged with bacteria under heat stress, that methylation did correlate with expression, but only for a restricted subset of genes."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So real coupling can exist, but it's gene-specific, not a broad blanket effect. That's a useful frame."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "One more piece I loved. Steven called single nucleotide polymorphisms from the RNA sequencing reads, basically genotyping each sample, and found five mislabeled samples and two clonemate pairs."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Clonemates meaning two supposedly separate colonies that are genetically the same individual?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Right. The main conclusions held after correcting for all of it. That matters, because colony was the dominant factor for methylation, so you really want to know who's who."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And the second coral post is about tensor decomposition?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Yes, plus elastic net modeling. Steven tried to reproduce a rank-35 tensor decomposition from a prior conference talk and found it had never converged and was unstable."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ouch. But better to find that now."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exactly. A split-half stability test chose a rank of 2 to 3 instead. That simpler model revealed a genuine site-difference component shared across species in Porites evermanni and Pocillopora tuahiniensis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "But not Acropora?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Not Acropora pulchra. There, the apparent site effect was actually RNA extraction batch."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Another confound wearing a biology costume. So what drives the real site component?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "No single regulatory layer explained it on its own. Not long noncoding RNAs, not microRNAs, not gene body methylation. And re-running with the sample-identity corrections didn't change those conclusions."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "There's a related preprint too, from Durkin and colleagues, an overlapping author group working on the same three species. It reports a conserved network in which microRNAs and long noncoding RNAs regulate the methylation machinery itself."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And we should flag that it's a preprint, so not yet peer-reviewed. It's helpful background, though."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Agreed. Okay Maya, I've been waiting for the sea lice."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Two rounds of it this week. Steven is trying to predict which secreted proteins from the sea louse Caligus rogercresseyi physically contact proteins from Atlantic salmon, Salmo salar, at the skin, mucus, and blood interface."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Basically, which louse proteins are doing the work when a parasite sits on a fish."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Right. Round one used four scoring channels: curated rules about domains and mechanisms, a large language model acting as a mechanism judge, interolog transfer, and structural co-folding with a tool called Boltz-2."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And how did they fare?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Once tested against random background pairs, three of the four showed no real pair-level predictive power. That's the curated rules, the language model judge, and most of the interolog transfer. Only the structural co-folding channel carried signal."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's a bracing result for the language model judge."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And there's more. The 505 pairs selected by sequence and sent to co-folding produced eight strong calls, but they didn't significantly beat random pairs. A Fisher's exact test gave a p value of 0.65."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So the sequence-based shortlist wasn't predicting anything. It was just a way to keep compute costs down."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's exactly how the post frames it: an honest negative result."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "I appreciate that. It's tempting to show off the eight strong calls and stop there."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Round two then fixed round one's flawed background. Steven exhaustively enumerated the protease and protease-inhibitor axis, using arms matched by protein class and a properly sized random-pair null matched for depth."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And did the structural thresholds survive?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "They did. Round two confirmed the calibration: an interface score called i-p-S-A-E of at least 0.70, and an interface confidence score of at least 78.4. Buried surface area was confirmed again as anti-predictive."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Anti-predictive meaning it pointed the wrong way. You might assume more buried interface means a real contact, but here it didn't help."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Right. From 214 passing pairs, the triage narrowed things through a shortlist to two strong candidates, both Kunitz-domain proteins from the louse."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And Kunitz domains are a well-known protease-inhibitor fold, so it fits the axis they were testing. What would settle it?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The proposed next step is to express those proteins recombinantly and test whether they inhibit salmon trypsin. The post calls that the decisive experiment. It's proposed, not done yet."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Computation narrows it to two, then the bench decides. Nice arc."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Now to the oysters, where heat was the theme. Hazel Abrahamson ran the second exposure in their sublethal and lethal heat experiment."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Remind us of the design."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The question is whether a sublethal heat prime protects oysters against a later lethal stress. The prime is 37 degrees Celsius for one hour, followed by a week of recovery. Hazel designed this back in October and ran the first exposure on November eighteenth."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So this week was the big one."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "One hour at 44 degrees Celsius. Hazel was candid that temperature control wasn't perfect. The water bath dipped into the high 30s when the samples went in, then stabilized at target by about 20 minutes."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Good to have that written down. Whether that dip matters is an open question, and noting it in the notebook is exactly what makes interpretation honest later."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hazel sampled a subset after the stress for glycogen levels and for heat-shock and metabolic gene expression. The rest went back to recovery, and the survival analysis is planned for next week."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "There's supportive literature here. Chen and colleagues, working with gills of the oyster Crassostrea angulata, found that a sublethal heat pre-exposure reduced tissue damage and cell death during a later lethal challenge."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And a caveat from Lugue and colleagues in the black-lip pearl oyster, Pinctada margaritifera. Embryonic heat priming improved later thermal tolerance in one family and reduced it in another."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So priming may depend on genetic background and life stage. Worth keeping in mind when Hazel's survival numbers come in."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Staying with priming, Ariana Huffmyer's notebook reports an outplant check done by Emily Carrington's team. They looked at seed from the repeat thermal-priming experiment, a ten degree Celsius increase for six weeks at the University of Washington and Point Whitney, which was outplanted at Westcott Shellfish in July."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "What did they find?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "They took size images and moved individuals larger than fifteen millimeters into outplant bags. One outlier, bag 344, had unexpectedly small oysters, so it was split into size fractions to keep an eye on."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And the racks?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "They're currently at the upper tidal limit and may be moved lower to avoid winter freezing. This timepoint becomes the baseline for a year-long survival and growth analysis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Then there's the Sequim Bay growth analysis, which I thought was really careful work. Maddy, Noah, and Eliza measured oyster size from images at four outplant timepoints, comparing controls with a weekly 25 degree Celsius exposure."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And they converted size to volume with a polynomial model trained on Goose Point data."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Right, and rather than collapsing everything into one growth rate, they analyzed size over time with a linear mixed model. Date was significant, but there was no significant treatment effect and no treatment by date interaction."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And the surprise?"
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "An unexpected drop in size at the May 2026 timepoint. They re-checked it, confirmed the numbers were correct, and think it likely reflects larger individuals dying rather than measurement error. So the dataset will be interpreted cautiously."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's a nice example of chasing an odd number instead of quietly dropping it."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Agreed. Quick hits?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse Lowe did mortality checks and water chemistry across the tank rooms. The rack system and the blue tanks, which got full water changes, looked healthy, with zero ammonia and nitrite. But the water chemistry trial tank showed pH 7.4, alkalinity of 20, elevated ammonia and nitrite, and nitrate above 200."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That tank probably needs some attention."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana also posted December goals. They carry forward manuscripts on Hawaii 2023, Moorea 2023, the Westcott and Manchester oysters, and a hardening review, along with Moorea RNA sequencing, metabolomics, and lipidomics analyses, oyster field work, and planning for a symposium at the Society for Integrative and Comparative Biology meeting."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's a full plate. And Sam White, Grace Crandall, Megan Ewing, and Kathleen Durkin's notebooks were quiet this week."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "So, the threads: a pathogen fingerprint hiding in public sea star data, coral methylation acting as a stable colony trait once confounds are cleared away, and a sea louse screen that earned its two candidates by first admitting what didn't work."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Plus a heat-priming survival readout from Hazel coming next week. I'm curious to see it."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Me too. That's This Week in F-T-R. Thanks for listening, and keep those notebooks open."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "See you next week."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 9094,
+    "output_tokens": 10669
+  }
+}

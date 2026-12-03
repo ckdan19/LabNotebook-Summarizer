@@ -1,0 +1,390 @@
+{
+  "episode_title": "Huellas en estrellas de mar y negativos honestos",
+  "description": "Steven Roberts encuentra una huella consistente de Vibrio pectenicida en datos públicos de secuenciación de estrellas de mar, descubre que la metilación de corales se comporta como un rasgo estable de cada colonia y acota un tamizaje de proteínas de piojo de mar y salmón a dos candidatos, después de reportar con franqueza un resultado negativo. Por el lado de las ostras, Hazel Abrahamson realiza el desafío de calor letal en un experimento de preacondicionamiento térmico, y el cuaderno de Ariana Huffmyer reporta una revisión de siembra en terreno en Westcott y un cuidadoso análisis de crecimiento en Sequim Bay.",
+  "show_notes": [
+    "Tamizaje de datos públicos de secuenciación de estrellas de mar en busca de una huella de Vibrio pectenicida, con una tasa de detección perfecta en un conjunto de datos de un desafío hecho en el laboratorio (Steven Roberts, Tumbling Oysters; conecta con el ensayo previo de cu pe ce erre de Grace Crandall)",
+    "Partición de varianza de un año de datos de metilación, expresión y fisiología en tres especies de coral de Moorea, más revisiones de identidad de muestras que encontraron etiquetas erróneas y clones (Steven Roberts, Tumbling Oysters)",
+    "Reproducción de una descomposición tensorial de rango treinta y cinco en la serie de tiempo de corales, que resultó nunca haber convergido; un rango estable de dos a tres revela un componente de sitio (Steven Roberts, Tumbling Oysters)",
+    "Co-plegamiento de proteínas de piojo de mar y salmón del Atlántico: resultado negativo en la primera ronda y una segunda ronda que acota a dos candidatos con dominio Kunitz (Steven Roberts, Tumbling Oysters)",
+    "Segunda exposición, un desafío letal a cuarenta y cuatro grados Celsius, en el experimento de preacondicionamiento térmico subletal y letal en ostras (Hazel Abrahamson, Genefish)",
+    "Revisión de la semilla de ostra del experimento repetido de preacondicionamiento térmico sembrada en terreno en Westcott Shellfish, realizada por el equipo de Emily Carrington (cuaderno de Ariana Huffmyer)",
+    "Análisis de crecimiento del proyecto de endurecimiento en Sequim Bay, a cargo de Maddy, Noah y Eliza (cuaderno de Ariana Huffmyer)",
+    "Revisiones de mortalidad en las salas de estanques y un estanque de prueba de química del agua con lecturas preocupantes (Jesse Lowe, Genefish)",
+    "Publicación con las metas de diciembre de dos mil veintiséis (cuaderno de Ariana Huffmyer)"
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Imagínense esto. En algún lugar del archivo público de datos de secuenciación de estrellas de mar, un patógeno ha estado dejando una huella. Corrida tras corrida aparece la misma proporción, incluso en conjuntos de datos que nadie había marcado."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y cuando lo contrastaron con animales que habían infectado a propósito en el laboratorio, todos y cada uno de los animales expuestos se encendieron, mientras los controles se quedaron cerca del nivel de fondo. Ese es un resultado que deja contento a cualquiera."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "De verdad que sí. Bienvenidos y bienvenidas a This Week in efe te erre, la edición en español. Temporada diez, episodio dos, el programa donde revisamos los cuadernos abiertos del Roberts Lab de la última semana. Soy Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y yo soy Theo. Fue una semana un poco más tranquila: tres de nuestras siete fuentes de cuadernos tuvieron actividad. Pero lo que llegó viene con harta sustancia. Tenemos estrellas de mar, corales, piojos de mar y un montón de ostras estresadas por calor."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Partamos con lo del comienzo. Steven Roberts revisó prácticamente todas las corridas de secuenciación de estrellas de mar del Sequence Read Archive, el gran repositorio público administrado por el National Center for Biotechnology Information, buscando Vibrio pectenicida. Esa es la bacteria que hace poco se vinculó con la enfermedad del desgaste de las estrellas de mar."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Prácticamente todas las corridas? ¿Cómo se hace eso sin descargar una montaña de lecturas crudas?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El truco es que el archivo ya tiene clasificaciones de lecturas para cada corrida, hechas con una herramienta llamada STAT. Entonces, en vez de reanalizar todo, Steven usó esas clasificaciones existentes y miró la proporción entre las lecturas de Vibrio pectenicida y el total de lecturas de Vibrio."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y esa proporción es la huella."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exacto. En los conjuntos de datos que ya se sabía que eran positivos, se mantuvo consistentemente en torno a cero coma setenta y cuatro. Después, la misma firma apareció en corridas que nunca habían sido marcadas, incluyendo una segunda especie hospedera: un conjunto de datos de secuenciación del genoma completo de Pisaster de la California Academy of Sciences."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Voy a especular un poquito sobre por qué usar una proporción es astuto. Los conteos crudos de lecturas varían con la profundidad de secuenciación y con cuánto material bacteriano terminó en la biblioteca. Una proporción dentro del género Vibrio podría mantenerse más estable entre conjuntos de datos muy distintos. Ojo, esa es mi interpretación, no algo que diga la publicación."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Justo. Y la validación más limpia vino de casa: un conjunto de datos de secuenciación de a erre ene de un desafío de desgaste de estrellas de mar hecho en el mismo laboratorio. Todos los animales expuestos experimentalmente salieron positivos, y los controles se quedaron cerca del nivel de fondo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ese es el resultado que yo querría ver antes de confiar en los positivos de los datos públicos. ¿Y qué viene ahora?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Mapear las corridas con la señal más fuerte contra el genoma de referencia de la cepa llamada efe hache ce efe tres. La conexión con la literatura le da sentido a ese paso. Un perfil del microbio publicado por Blackwood y colegas señala que efe hache ce efe tres es la cepa vinculada al desgaste de las estrellas de mar, mientras que otra cepa distinta causa mortalidad en larvas de ostión a través de una toxina diferente."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "O sea, detectar a nivel de especie es solo la mitad de la historia. Uno quiere saber qué cepa está mirando."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Tal cual. Otro artículo, de McCracken y colegas, estudió estrellas de mar girasol silvestres, Pycnopodia helianthoides, durante un brote en el sureste de Alaska. Detectaron Vibrio pectenicida en algunos animales enfermos, pero era demasiado escaso para un análisis detallado."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Que es justo el problema de detección en que una huella más sensible podría ayudar. Eso sí, el resumen es cuidadoso aquí: ninguno de estos artículos pone a prueba directamente un tamizaje computacional de todo el archivo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Buena advertencia. También hay un hilo bonito dentro del laboratorio. En octubre, Grace Crandall corrió un ensayo de cu pe ce erre, o sea, pe ce erre cuantitativo, dirigido a Vibrio pectenicida en a de ene de hisopados de pasto marino recolectados este año en Friday Harbor Labs. Entonces hay vigilancia en el laboratorio húmedo y ahora un tamizaje computacional apuntando al mismo patógeno."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Dos herramientas súper distintas apuntando al mismo bicho. Eso me gusta harto."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Bueno, de las estrellas de mar a los corales. Steven también publicó dos análisis grandes de una serie de tiempo de un año en Moorea que abarca tres especies de coral: Acropora pulchra, Porites evermanni y Pocillopora tuahiniensis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Este es el conjunto de datos con metilación, expresión génica y fisiología, todo medido durante un año, ¿cierto?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ese mismo. La primera publicación pregunta qué moldea cada capa, usando partición de varianza. En los genes metilados, la colonia explicó entre treinta y cuarenta y tres por ciento de la varianza, y el tiempo explicó apenas entre dos y cinco por ciento."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "O sea, la metilación casi no se mueve con las estaciones. Se comporta más como un rasgo estable de cada colonia."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sí. La expresión y la fisiología, en cambio, siguen mayormente la estación del año."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Aquí va la pregunta que me imagino que se están haciendo: si la metilación es estable y la expresión es estacional, ¿están conectadas de alguna forma?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ahí está la vuelta de tuerca. Al principio parecía haber un acoplamiento dentro de cada colonia entre metilación y expresión. Mirándolo con más detalle, resultó ser un factor de confusión a nivel de toda la muestra, ligado a la composición de la biblioteca y del tejido, no una regulación específica de genes."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Es una trampa en la que es súper fácil caer. Si una muestra tiene una mezcla de tejidos un poquito distinta, todas sus mediciones se corren juntas, y eso puede parecer coordinación."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y la literatura respalda esto. Xu y colegas trabajaron con la anémona de mar Nematostella vectensis y encontraron que eliminar experimentalmente la metilación del a de ene tuvo un efecto mínimo en la expresión génica. En cambio, provocó transcripción espuria impulsada por elementos transponibles."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Entonces, al menos en un cnidario, la metilación del cuerpo génico se parece menos a una perilla de expresión y más a una protección contra la transcripción descarriada."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y Barno y colegas encontraron, en Pocillopora verrucosa desafiada con bacterias bajo estrés térmico, que la metilación sí se correlacionaba con la expresión, pero solo en un subconjunto restringido de genes."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Así que el acoplamiento real puede existir, pero es específico de ciertos genes, no un efecto parejo para todo. Es un marco bien útil."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Una cosa más que me encantó. Steven identificó polimorfismos de un solo nucleótido a partir de las lecturas de secuenciación de a erre ene, básicamente genotipificando cada muestra, y encontró cinco muestras mal etiquetadas y dos pares de clones."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Clones en el sentido de dos colonias supuestamente separadas que genéticamente son el mismo individuo?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exacto. Las conclusiones principales se mantuvieron después de corregir todo eso. Y eso importa, porque la colonia era el factor dominante para la metilación, así que uno realmente quiere saber quién es quién."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y la segunda publicación de corales es sobre descomposición tensorial?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sí, más modelamiento con red elástica. Steven intentó reproducir una descomposición tensorial de rango treinta y cinco de una charla anterior en un congreso, y descubrió que nunca había convergido y era inestable."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Auch. Pero mejor darse cuenta ahora."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Tal cual. Una prueba de estabilidad dividiendo los datos en mitades eligió en cambio un rango de dos a tres. Ese modelo más simple reveló un componente genuino de diferencia entre sitios, compartido entre especies, en Porites evermanni y Pocillopora tuahiniensis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Pero no en Acropora?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "No en Acropora pulchra. Ahí, el aparente efecto de sitio era en realidad el lote de extracción de a erre ene."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Otro factor de confusión disfrazado de biología. ¿Y qué explica el componente de sitio real?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ninguna capa regulatoria lo explicó por sí sola. Ni los a erre ene largos no codificantes, ni los micro a erre ene, ni la metilación del cuerpo génico. Y volver a correr los análisis con las correcciones de identidad de las muestras no cambió esas conclusiones."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "También hay un preprint relacionado, de Durkin y colegas, un grupo de autores que se traslapa con este y que trabaja en las mismas tres especies. Reporta una red conservada en la que los micro a erre ene y los a erre ene largos no codificantes regulan la propia maquinaria de metilación."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y hay que aclarar que es un preprint, o sea, todavía no tiene revisión por pares. Pero sirve harto como contexto."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "De acuerdo. Ya po, Maya, estaba esperando a los piojos de mar."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Esta semana vienen dos rondas. Steven está tratando de predecir qué proteínas secretadas por el piojo de mar Caligus rogercresseyi entran en contacto físico con proteínas del salmón del Atlántico, Salmo salar, en la interfaz de piel, mucus y sangre."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Básicamente, qué proteínas del piojo hacen la pega cuando el parásito se instala sobre un pez."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exacto. La primera ronda usó cuatro canales de puntuación: reglas curadas sobre dominios y mecanismos, un modelo de lenguaje grande actuando como juez de mecanismos, transferencia por interólogos, y co-plegamiento estructural con una herramienta llamada Boltz dos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y cómo les fue?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Al contrastarlos con pares de fondo aleatorios, tres de los cuatro no mostraron un poder predictivo real a nivel de pares. Esos son las reglas curadas, el juez basado en modelo de lenguaje y la mayor parte de la transferencia por interólogos. Solo el canal de co-plegamiento estructural tenía señal."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Es un resultado bien duro para el juez basado en modelo de lenguaje."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y hay más. Los quinientos cinco pares seleccionados por secuencia y enviados a co-plegamiento produjeron ocho predicciones fuertes, pero no superaron significativamente a los pares aleatorios. Una prueba exacta de Fisher dio un valor p de cero coma sesenta y cinco."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Entonces la preselección basada en secuencia no estaba prediciendo nada. Era solo una forma de bajar los costos computacionales."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Así mismo lo plantea la publicación: un resultado negativo honesto."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Eso lo valoro. Es tentador lucirse con las ocho predicciones fuertes y quedarse ahí."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La segunda ronda corrigió el fondo defectuoso de la primera. Steven enumeró de forma exhaustiva el eje de proteasas e inhibidores de proteasas, usando brazos pareados por clase de proteína y un modelo nulo de pares aleatorios de tamaño adecuado, pareado en profundidad."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y los umbrales estructurales se mantuvieron?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sí. La segunda ronda confirmó la calibración: un puntaje de interfaz llamado i pe ese a e de al menos cero coma setenta, y un puntaje de confianza de interfaz de al menos setenta y ocho coma cuatro. Y otra vez se confirmó que el área de superficie enterrada es antipredictiva."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Antipredictiva quiere decir que apuntaba para el lado contrario. Uno podría suponer que más interfaz enterrada significa un contacto real, pero acá no ayudó."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exacto. De doscientos catorce pares que pasaron el filtro, el triaje fue acotando las opciones hasta una lista corta y luego a dos candidatos fuertes, ambas proteínas con dominio Kunitz del piojo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y los dominios Kunitz son un plegamiento de inhibidor de proteasas muy conocido, así que calza con el eje que estaban probando. ¿Qué lo resolvería?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El siguiente paso propuesto es expresar esas proteínas de forma recombinante y probar si inhiben la tripsina del salmón. La publicación lo llama el experimento decisivo. Ojo, está propuesto, todavía no se ha hecho."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La computación lo reduce a dos y después el mesón de laboratorio decide. Bacán ese arco."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ahora vamos a las ostras, donde el tema fue el calor. Hazel Abrahamson realizó la segunda exposición de su experimento de calor subletal y letal."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Recuérdanos el diseño."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La pregunta es si un preacondicionamiento con calor subletal protege a las ostras frente a un estrés letal posterior. El preacondicionamiento es de treinta y siete grados Celsius por una hora, seguido de una semana de recuperación. Hazel diseñó esto en octubre y realizó la primera exposición el dieciocho de noviembre."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Entonces esta semana tocaba la grande."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Una hora a cuarenta y cuatro grados Celsius. Hazel dejó registrado con total franqueza que el control de temperatura no fue perfecto. El baño de agua bajó a la parte alta de los treinta grados cuando entraron las muestras, y luego se estabilizó en la temperatura objetivo a los veinte minutos, más o menos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Qué bueno que eso quede por escrito. Si esa baja importa o no es una pregunta abierta, y anotarlo en el cuaderno es justamente lo que permite interpretar con honestidad más adelante."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hazel muestreó un subconjunto después del estrés para medir niveles de glucógeno y la expresión de genes de choque térmico y metabólicos. El resto volvió a recuperación, y el análisis de supervivencia está planificado para la próxima semana."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Aquí hay literatura que apoya la idea. Chen y colegas, trabajando con branquias de la ostra Crassostrea angulata, encontraron que una preexposición a calor subletal redujo el daño tisular y la muerte celular durante un desafío letal posterior."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y una advertencia de Lugue y colegas en la ostra perlera de labio negro, Pinctada margaritifera. El preacondicionamiento térmico embrionario mejoró la tolerancia térmica posterior en una familia y la redujo en otra."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "O sea, el preacondicionamiento podría depender del trasfondo genético y de la etapa de vida. Vale la pena tenerlo en mente cuando lleguen los números de supervivencia de Hazel."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Siguiendo con el preacondicionamiento, el cuaderno de Ariana Huffmyer reporta una revisión de siembra en terreno hecha por el equipo de Emily Carrington. Revisaron semilla del experimento repetido de preacondicionamiento térmico, un aumento de diez grados Celsius durante seis semanas en la Universidad de Washington y en Point Whitney, que se sembró en terreno en Westcott Shellfish en julio."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y qué encontraron?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Tomaron imágenes para medir tamaño y pasaron los individuos de más de quince milímetros a bolsas de cultivo en terreno. Hubo un caso atípico, la bolsa trescientos cuarenta y cuatro, que tenía ostras inesperadamente chicas, así que la separaron en fracciones por tamaño para irle haciendo seguimiento."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y las estructuras de cultivo?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Actualmente están en el límite superior de la marea y podrían moverlas más abajo para evitar que se congelen en invierno. Este punto de muestreo pasa a ser la línea base para un análisis de supervivencia y crecimiento de un año."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Después está el análisis de crecimiento de Sequim Bay, que me pareció un trabajo súper cuidadoso. Maddy, Noah y Eliza midieron el tamaño de las ostras a partir de imágenes en cuatro puntos de muestreo tras la siembra en terreno, comparando los controles con una exposición semanal a veinticinco grados Celsius."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y convirtieron el tamaño a volumen con un modelo polinomial entrenado con datos de Goose Point."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Claro, y en vez de resumir todo en una sola tasa de crecimiento, analizaron el tamaño a lo largo del tiempo con un modelo lineal mixto. La fecha fue significativa, pero no hubo un efecto significativo del tratamiento ni interacción entre tratamiento y fecha."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "¿Y la sorpresa?"
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Una caída inesperada del tamaño en el punto de mayo de dos mil veintiséis. Lo volvieron a revisar, confirmaron que los números estaban correctos, y creen que probablemente refleja la muerte de los individuos más grandes más que un error de medición. Así que el conjunto de datos se va a interpretar con cautela."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Es un buen ejemplo de perseguir un número raro en vez de borrarlo calladito."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "De acuerdo. ¿Noticias breves?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse Lowe hizo revisiones de mortalidad y de química del agua en las salas de estanques. El sistema de estantes y los estanques azules, que tuvieron recambio completo de agua, se veían sanos, con cero amoníaco y cero nitrito. Pero el estanque de prueba de química del agua mostró un pe hache de siete coma cuatro, una alcalinidad de veinte, amoníaco y nitrito elevados, y nitrato sobre doscientos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "A ese estanque probablemente hay que ponerle ojo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana también publicó sus metas de diciembre. Incluyen seguir con manuscritos sobre Hawái dos mil veintitrés, Moorea dos mil veintitrés, las ostras de Westcott y Manchester, y una revisión sobre endurecimiento, junto con análisis de secuenciación de a erre ene, metabolómica y lipidómica de Moorea, trabajo de terreno con ostras y la planificación de un simposio en la reunión de la Society for Integrative and Comparative Biology."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Harta pega. Y los cuadernos de Sam White, Grace Crandall, Megan Ewing y Kathleen Durkin estuvieron tranquilos esta semana."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Entonces, los hilos de la semana: una huella de patógeno escondida en datos públicos de estrellas de mar, la metilación de corales comportándose como un rasgo estable de la colonia una vez que se despejan los factores de confusión, y un tamizaje de piojos de mar que se ganó sus dos candidatos admitiendo primero lo que no funcionó."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Además del resultado de supervivencia del preacondicionamiento térmico de Hazel, que viene la próxima semana. Tengo harta curiosidad por verlo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Yo también. Esto fue This Week in efe te erre. Gracias por escucharnos, y mantengan esos cuadernos abiertos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Nos escuchamos la próxima semana."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 9108,
+    "output_tokens": 19932
+  }
+}

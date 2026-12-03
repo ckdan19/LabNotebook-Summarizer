@@ -20,6 +20,26 @@
         "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/11/twif-s10e01-es.mp3",
         "minutes": 16.5
       }
+    },
+    {
+      "season": 10,
+      "episode": 2,
+      "title": "TWIF S10E02 - Sea Star Fingerprints and Honest Negatives",
+      "digest": "full-lab-digest-2026-11-30-7d.md",
+      "published": "2026-12-03",
+      "status": "publish",
+      "post_url": "https://genefish.wordpress.com/2026/12/02/twif-s10e02-sea-star-fingerprints-and-honest-negatives/",
+      "post_id": 10205,
+      "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e02.mp3",
+      "minutes": 16.7,
+      "spanish": {
+        "title": "TWIF S10E02 (Espa\u00f1ol) - Huellas en estrellas de mar y negativos honestos",
+        "status": "publish",
+        "post_url": "https://genefish.wordpress.com/2026/12/02/twif-s10e02-espanol-huellas-en-estrellas-de-mar-y-negativos-honestos/",
+        "post_id": 10206,
+        "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e02-es.mp3",
+        "minutes": 17.4
+      }
     }
   ]
 }
