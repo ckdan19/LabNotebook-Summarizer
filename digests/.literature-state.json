@@ -1,6 +1,7 @@
 {
-  "last_run_date": "2026-11-22",
+  "last_run_date": "2026-12-04",
   "connected_urls": [
+    "https://genefish.wordpress.com/2026/12/03/12-02-mortality-checks-in-sublethal-lethal-experiment/",
     "https://genefish.wordpress.com/2026/11/19/water-quality-testing-adjustment-feeding-regimen-adjustment-for-aquilonastras-quick-transcriptomic-update/",
     "https://genefish.wordpress.com/2026/11/20/tank-room-shore-room-and-water-chemistry-trials-3/",
     "https://genefish.wordpress.com/2026/11/18/tank-room-shore-room-and-water-chemistry-trials-2/",
@@ -56,7 +57,12 @@
     "https://robertslab.github.io/sams-notebook/posts/2026/2026-02-02-qPCR-Analysis---M.gigas-PolyIC-Data-from-Valentinas-Project/",
     "https://genefish.wordpress.com/2026/10/27/tank-room-and-water-chemistry-trial-3/"
   ],
-  "deferred_urls": [],
+  "deferred_urls": [
+    {
+      "url": "https://genefish.wordpress.com/2026/12/03/failures-and-successes-in-rearing-so-far/",
+      "first_deferred": "2026-12-04"
+    }
+  ],
   "publish_log": [
     {
       "date": "2026-08-18",
@@ -237,6 +243,11 @@
       "date": "2026-11-21",
       "status": "publish",
       "url": "https://genefish.wordpress.com/2026/11/21/daily-literature-connections-2026-11-21/"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "publish",
+      "url": "https://genefish.wordpress.com/2026/12/04/daily-literature-connections-2026-12-04/"
     }
   ]
 }
