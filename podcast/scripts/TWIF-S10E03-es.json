@@ -1,0 +1,320 @@
+{
+  "episode_title": "Ostras chicas, metabolismo grande, lecciones duras",
+  "description": "Dos experimentos de calor donde el estrés tapó la señal, el rediseño que propone Steven Roberts para el piloto de El Niño de Grace Crandall, y una comparación con resazurina que muestra que las ostras chicas tienen un metabolismo mucho más alto que las grandes, con advertencias importantes. Además, la integración de metabolómica y lipidómica de corales de Ariana Huffmyer, el trabajo de Grace con ADN de mejillones y qPCR, y una semana movida en la sala de estanques.",
+  "show_notes": [
+    "Experimento de priming con calor subletal y letal: la revisión de mortalidad a una semana muestra entre 57 y 100 por ciento de mortalidad en los cuatro grupos, incluidos los controles, con literatura contradictoria y de contexto (Hazel Abrahamson, Genefish WordPress)",
+    "Revisión y rediseño de un solo factor del piloto de exposición a El Niño de septiembre, donde las condiciones de los estanques se desviaron y las familias del estanque El Niño colapsaron al día 7 (Steven Roberts, Tumbling Oysters, revisando el piloto de Grace Crandall)",
+    "Comparación del metabolismo por etapa de vida con resazurina en Magallana gigas a 36 grados Celsius: post de métodos y análisis, con ostras de 10 milímetros mostrando un metabolismo normalizado por tamaño mucho más alto y factores de confusión del montaje señalados (cuaderno de Sam White, ensayos realizados por Jake Balzer)",
+    "Tropiezos en la crianza de estrellas de mar Aquilonastra por vaivenes de salinidad, agua ya estabilizada y planes para hacer un piloto del ensayo de resazurina (Samuel Slutz, Genefish WordPress)",
+    "Metabolómica y lipidómica de E5 Coral en Acropora, Pocillopora y Porites, donde la identidad de la especie domina y aparece un espectro entre auge y caída y tolerancia al estrés (cuaderno de laboratorio de Ariana Huffmyer)",
+    "Metas de diciembre, extracciones de ADN de mejillones y primeros resultados de qPCR para las muestras de mejillones de 2026 (cuaderno de Grace Crandall)",
+    "Revisiones de química del agua y reparaciones en la sala de estanques (Jesse Lowe), recambio de mangueras en el sistema de repisas (jbalzer5) y procesamiento de largos del lote 8 de Goose Point (Christina Zhang), todo en Genefish WordPress"
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Les traigo un acertijo de los cuadernos de esta semana. Hazel Abrahamson armó un experimento de calor con cuatro grupos de ostras. Una semana después del gran desafío térmico, Hazel volvió a contar. Entre cincuenta y siete y cien por ciento de las ostras estaban muertas. En todos los grupos. Incluido el grupo que nunca recibió calor."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Espera, ¿incluido el control? Esa es la parte que te hace dejar el café a un lado al tiro."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "¿Cierto? Y no es el único experimento de esta semana donde el estrés se comió la señal. Así que vamos con todo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Les damos la bienvenida a This Week in efe te erre, en su edición en español, temporada diez, episodio tres. Soy Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y yo soy Theo. Cubrimos del primero al siete de diciembre. Cinco de los siete cuadernos del laboratorio tuvieron actividad, y tenemos estrés térmico que se pasó de la raya, ostras chiquititas con un metabolismo desproporcionado, lípidos de coral, a de ene de mejillones, o choritos, como les decimos acá, y una sala de estanques con harto movimiento."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Partamos con el experimento de Hazel, porque es un diseño clásico. Es un montaje factorial que pone a prueba el priming, o preacondicionamiento. Algunas ostras recibieron primero una exposición subletal al calor: una hora a treinta y siete grados Celsius. Después vino lo que se suponía que iba a ser un desafío letal: una hora a cuarenta y cuatro grados Celsius."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La idea general del priming es que un estrés suave podría preparar a un animal para aguantar uno peor más adelante. Y Hazel lo está mirando a través de la supervivencia, el glucógeno y la expresión génica."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exacto. El post de esta semana es la revisión de mortalidad a una semana de la exposición letal. Viene después de los posts de la primera y la segunda exposición de Hazel, del dieciocho y del veinticinco de noviembre. Y la mortalidad fue alta en los cuatro grupos, entre cincuenta y siete y cien por ciento, incluido el control que no recibió calor ni en la primera ni en la segunda etapa."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Lo que hace súper difícil ver si el priming ayudó en algo a la supervivencia. Si hasta los animales sin tratamiento se están muriendo, queda poco espacio para que aparezca un efecto protector."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Así lo plantea Hazel también. El post no explica por qué murieron los controles, así que no deberíamos andar adivinando una causa."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Justo. Pero la búsqueda de literatura del resumen semanal encontró algo interesante. Un estudio de dos mil veintiséis de Chen y colegas, en Crassostrea angulata, usó un diseño parecido, con control, subletal, priming y letal, y encontró que el priming redujo significativamente el daño en el tejido de las branquias y la muerte celular bajo calor letal."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "En el papel, eso choca con el resultado de Hazel. Pero el resumen lo marca como algo que necesita verificación humana. Los puntos finales son distintos, daño de tejido versus muerte del animal completo; puede que las especies sean distintas, y la severidad de la exposición también podría variar. Y la propia mortalidad de los controles en el experimento de Hazel podría explicar la diferencia."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "También hay un preprint de este mismo laboratorio, de Baird y colegas, que todavía no pasa por revisión de pares. La descendencia de reproductores con priming inmune usando poli i ce tuvo treinta y cinco por ciento menos mortalidad que los controles a cuarenta grados, pero diecisiete por ciento más mortalidad a cuarenta y dos grados."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "O sea, el beneficio se dio vuelta a medida que subía el calor."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Claro. Y ese es otro tipo de priming, inmune en vez de térmico. Pero el resumen sugiere, y yo diría que esto es especulativo, que cuarenta y cuatro grados podría estar simplemente fuera del rango donde el priming puede ayudar."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y el experimento no ha terminado. Hazel planea analizar ahora el glucógeno en los cuatro grupos, y después seguir con pe ce erre cuantitativa, o cu pe ce erre, para la expresión génica. Así que la fisiología todavía podría contar una historia, aunque la supervivencia no pueda."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Lo que nos lleva a nuestro segundo caso de un estrés que se pasó de largo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "En Tumbling Oysters, Steven Roberts escribió notas de lectura sobre el piloto de exposición a El Niño que Grace Crandall hizo en septiembre, y que Grace resumió en octubre. El plan era con dos estanques. El estanque El Niño apuntaba a veintiséis grados Celsius, treinta unidades prácticas de salinidad y alimentación semanal. El control, a dieciocho grados, veinte unidades prácticas de salinidad y alimentación tres veces por semana."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y déjame adivinar: los estanques no cooperaron."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "No mantuvieron sus objetivos. Se fueron corriendo en direcciones opuestas, así que el contraste real quedó más cerca de veintiuno versus trece grados, y encima con un salto de salinidad en el estanque El Niño."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y las ostras?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Las seis familias del estanque El Niño se desplomaron a una supervivencia cercana a cero para el día siete. Las seis familias control se mantuvieron sobre ochenta y ocho por ciento. La exposición planeada era de diez días, así que el tratamiento fue letal mucho antes del punto final previsto."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Es un efecto enorme, pero ¿qué lo causó? La temperatura, la salinidad y la alimentación cambiaron todas al mismo tiempo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ese es justamente el punto de Steven. Están todas confundidas. Así que el seguimiento que se propone es un diseño de un solo factor. Una familia, tres temperaturas, dieciocho, veintidós y veintiséis grados, dos estanques por temperatura, treinta ostras por estanque, catorce días, conteos diarios y registro continuo de temperatura y salinidad."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y el objetivo explícito es una mortalidad graduada, no una mortalidad total. Eso me encanta, porque conecta directo con Hazel. Cuando se muere todo, no puedes comparar nada. Lo que quieres es dejar la perilla justo donde algunos animales sobreviven y otros no."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y esa conexión la hacemos nosotros, no el resumen, pero de verdad es la lección de la semana. Ya, pasemos de contar muertes al metabolismo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La historia de la resazurina."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El cuaderno de Sam White tiene dos posts. El primero, con fecha retroactiva al veinte de noviembre, documenta el montaje. Jake Balzer corrió tres ensayos metabólicos con resazurina en Magallana gigas, en tres clases de tamaño, más o menos diez, cuarenta y setenta milímetros, que representan distintas etapas de vida. Cada grupo pasó cuatro horas a treinta y seis grados Celsius, con lecturas de fluorescencia cada treinta minutos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Un repaso rápido para quienes nos escuchan. La resazurina es un colorante que las células vivas transforman, y el cambio en la fluorescencia sigue la actividad metabólica. El propio paper de validación del laboratorio, de Huffmyer y colegas, dos mil veintiséis, titulado From blue to pink, o sea, del azul al rosado, mostró que se correlaciona fuertemente con el consumo de oxígeno en ostras y que puede detectar óptimos de temperatura y diferencias a nivel de familia."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Después, el cuatro de diciembre, Sam publicó el análisis, usando el área bajo la curva, normalizada por tamaño, para comparar los tres grupos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y qué salió?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Las ostras de diez milímetros tuvieron un metabolismo normalizado por tamaño bastante más alto. Alrededor de cuatro coma cuatro veces más que las de cuarenta milímetros, y unas ocho coma cinco veces más que las de setenta milímetros, según la razón de medias geométricas. Los valores p fueron iguales o menores a cero coma cero cero cuarenta y dos en todas las pruebas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "O sea, las chiquititas andan a mil. ¿Y cuarenta versus setenta?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Más o menos uno coma nueve veces, pero no de forma consistentemente significativa. Los valores p fueron desde cero coma cero cuarenta y siete hasta cero coma cincuenta y cinco, según el método, y el resultado era sensible a una ostra atípica en el grupo de cuarenta milímetros."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ya, entonces el titular es potente, pero me tinca que hay una advertencia grande."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La hay, y Sam lo dice de frente. La clase de tamaño está confundida con el montaje del ensayo. Volúmenes de solución distintos, tiempos de lectura distintos, placas y blancos separados para cada grupo. El ensayo de diez milímetros se leyó en vivo en una placa de doce pocillos, mientras que los de cuarenta y setenta milímetros quedaron a cuatro grados Celsius antes de la lectura. Y las áreas de concha de las de setenta milímetros se midieron con elipses dibujadas a mano, en vez de análisis de partículas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Así que no se puede atribuir la diferencia solo a la etapa de vida. El resumen comenta que el patrón se ve consistente con efectos de escalamiento metabólico, pero el paper de validación no evalúa el escalamiento por tamaño, así que tampoco hay confirmación directa en la literatura, ni para un lado ni para el otro."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Los datos crudos ya están ordenados en el repositorio de investigación y desarrollo de reproductores de ostras, para esa comparación entre etapas de vida, así que esto es una base para seguir construyendo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y la resazurina se está extendiendo a otros animales. Samuel Slutz está criando estrellas de mar Aquilonastra, y después de capacitarse en el ensayo a principios de noviembre, Samuel planea hacer un piloto con las sobrevivientes."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y sobrevivientes es la palabra clave. El post de Samuel se titula, con harta honestidad, Failures and Successes in Rearing So Far, algo así como fracasos y éxitos en la crianza hasta ahora. Una baja de salinidad que no se detectó, a unas veinticinco partes por mil durante un cambio de agua, causó una mortalidad importante, y a eso se sumaron problemas de control de nutrientes después de salir del sistema de racks compartido."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y después vino una sobrecorrección, ¿cierto?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sí, un segundo evento de mortalidad por un salto de salinidad alta, hasta cuarenta partes por mil. Samuel también comenta lo difícil que es saber cuándo una estrella de mar se murió. Algunas se descomponen visiblemente con el tiempo; otras se desintegran en menos de veinticuatro horas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ese es un problema metodológico real para cualquiera que esté contando mortalidad. Bacán que quede por escrito."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La buena noticia es que el agua ya está estable: entre treinta y uno y treinta y tres partes por mil, cero amoníaco y cero nitrito, pe hache y nitrato estables, y una tapa en el estanque para reducir la evaporación. Samuel planea probar la resazurina con las sobrevivientes antes de escalar con ejemplares nuevos después del receso de fin de año."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Vámonos al arrecife."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana Huffmyer publicó la primera parte de un análisis de metabolómica y lipidómica para el proyecto E cinco Coral, con fecha retroactiva al veintinueve de noviembre. Integra ciento cuarenta y un metabolitos y trescientas setenta y una especies de lípidos en tres géneros de coral, Acropora, Pocillopora y Porites, muestreados en cuatro momentos en Moorea."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Entonces la gran pregunta es: ¿qué impulsa las diferencias? ¿La estación o la especie?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La especie, por lejos. Con análisis de varianza multivariado por permutaciones, la identidad de la especie dominó la varianza en la composición. Solo Pocillopora mostró un cambio estacional significativo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y ahí las razones de lípidos se ponen bien interesantes."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana miró la razón entre triglicéridos y ácidos grasos libres. Acropora parece depender de una movilización activa de lípidos, mientras que Porites y Pocillopora prefieren un almacenamiento estable de lípidos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "O sea, Acropora se está gastando los ahorros, y los otros los están guardando en el banco."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Buena forma de decirlo. Y el trabajo de correlaciones lo respalda. Con correlaciones de Spearman y un método multibloque llamado DIABLO, Acropora mostró el acoplamiento más estrecho entre lípidos y metabolitos: cuatro mil doscientos sesenta y un pares significativos, versus casi ninguno en Porites."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Lo que calza con un espectro: Acropora en el extremo de auge y caída, y Porites en el extremo tolerante al estrés. Y esto se apoya en el paper de E cinco Coral sobre estrategias fisiológicas."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "También hay un hilo bonito entre cuadernos. Cinco días antes, el veinticuatro de noviembre, Steven aplicó un enfoque completamente distinto, descomposición tensorial más red elástica, a los mismos datos de series de tiempo de E cinco."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Dos lentes sobre un mismo set de datos. Me encantaría ver si coinciden. Y desde la literatura, un estudio de dos mil veintiséis de Delgadillo-Ordoñez y colegas encontró que el lipidoma y el metaboloma de Pocillopora verrucosa se mantuvieron bastante uniformes entre morfotipos de color y localidades. Eso es consistente con que la especie, más que la variación a escala fina, sea el eje principal, aunque es contexto, no una confirmación directa."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ahora, Grace Crandall tuvo una semana llena, más allá de la revisión de El Niño. Su post de metas para diciembre plantea terminar el borrador multiespecie del capítulo dos, incluyendo volver a correr DESeq dos con un corte por bajo conteo de genes y actualizar los resultados de genes diferencialmente expresados; además, el trabajo de a de ene y cu pe ce erre con choritos; y dejar lista la propuesta de doctorado y agendar el examen general, todo esto junto con corregir pruebas como ayudante docente."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Harta pega para un solo mes."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y Grace ya está en eso. Registró una sesión de extracción de unas siete horas con dieciséis muestras de cuerpo completo de choritos, de efe hache ele dos mil veintiséis, más dos blancos de extracción. Homogeneización con Bullet Blender en submuestras de veinte miligramos, y después un protocolo de columnas DNeasy, eluyendo en trescientos microlitros."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y hubo un problema con las etiquetas?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Una discrepancia en el etiquetado, así que Grace descartó algunos tubos que ya estaban pesados, antes que arriesgar una confusión de muestras."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Doloroso, pero correcto. Perder un poco de tiempo de preparación es mejor que un cambio de muestras que no se puede deshacer."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Después vinieron los primeros resultados de cu pe ce erre, la placa once. La curva estándar se ve excelente: erre cuadrado de cero coma noventa y nueve, pendiente de menos tres coma treinta y tres, y eficiencia de noventa y nueve coma siete por ciento."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Más limpio que eso, difícil. ¿Y cuál es el pero?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Las réplicas en la dilución con menos copias salieron malas e inconsistentes, así que Grace no tiene claro si los resultados de baja concentración son señal real o ruido. Lo que viene: terminar las extracciones y placas que faltan, incluidos los hisopados de concha, y revisar de nuevo las curvas estándar de corridas anteriores."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Una ronda relámpago desde la sala de estanques?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Vamos. Jesse Lowe hizo revisiones de mortalidad y de química del agua en los sistemas rack, azul y amarillo. La mayoría estaba estable, pero el estanque de prueba de química del agua mostró amoníaco en cero coma veinticinco o más, nitrito en cero coma cinco y nitrato sobre doscientos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Así que ese estanque de prueba es una señal de alerta clara para la calidad del agua."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse también empezó a reemplazar válvulas y mangueras rotas en el sistema rack, y juntó las ostras de un estanque amarillo en otro. Y en un post de la cuenta jota balzer cinco se cambiaron las mangueras blancas viejas por mangueras azules nuevas en el sistema de repisas. Una manguera porfiada no hubo caso de sacarla y se quedó ahí. También se descartaron las ostras guardadas en la cámara de frío y se enjuagaron los contenedores."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Y el flujo de datos?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Christina Zhang pasó unas tres horas procesando mediciones de largo del lote ocho de Goose Point con la herramienta web OysterMeasurer, corrigiendo a mano los resultados automáticos. Pega constante que mantiene andando el seguimiento del crecimiento."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y Megan Ewing y Kathleen Durkin tuvieron semanas tranquilas en sus cuadernos."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Entonces, Theo, ¿con qué te quedas?"
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Calibración. Hazel y Grace se toparon con un estrés tan fuerte que la comparación desapareció, y el rediseño de Steven apunta a una mortalidad graduada. El análisis de Sam muestra un efecto grande, pero es honesto con los factores de confusión. Y los vaivenes de salinidad de Samuel nos recuerdan lo frágil que puede ser un sistema. Algunas de las mejores entradas de cuaderno esta semana son las que dicen: esto fue lo que salió mal, y así lo vamos a arreglar."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Bien dicho. Esto fue This Week in efe te erre. Gracias a todas las personas que mantuvieron sus cuadernos abiertos. Soy Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Yo soy Theo. Mantengan sus estanques estables y sus controles vivos. Nos escuchamos la próxima semana."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 8538,
+    "output_tokens": 19483
+  }
+}

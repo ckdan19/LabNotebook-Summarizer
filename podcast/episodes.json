@@ -40,6 +40,26 @@
         "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e02-es.mp3",
         "minutes": 17.4
       }
+    },
+    {
+      "season": 10,
+      "episode": 3,
+      "title": "TWIF S10E03 - Tiny Oysters, Big Metabolism, Hard Lessons",
+      "digest": "full-lab-digest-2026-12-07-7d.md",
+      "published": "2026-12-10",
+      "status": "publish",
+      "post_url": "https://genefish.wordpress.com/2026/12/09/twif-s10e03-tiny-oysters-big-metabolism-hard-lessons/",
+      "post_id": 10244,
+      "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e03.mp3",
+      "minutes": 15.6,
+      "spanish": {
+        "title": "TWIF S10E03 (Espa\u00f1ol) - Ostras chicas, metabolismo grande, lecciones duras",
+        "status": "publish",
+        "post_url": "https://genefish.wordpress.com/2026/12/09/twif-s10e03-espanol-ostras-chicas-metabolismo-grande-lecciones-duras/",
+        "post_id": 10245,
+        "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e03-es.mp3",
+        "minutes": 16.0
+      }
     }
   ]
 }

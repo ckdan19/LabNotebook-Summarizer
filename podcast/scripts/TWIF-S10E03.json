@@ -1,0 +1,320 @@
+{
+  "episode_title": "Tiny Oysters, Big Metabolism, Hard Lessons",
+  "description": "Two heat experiments where the stress overwhelmed the signal, Steven Roberts' redesign of Grace Crandall's El Niño pilot, and a resazurin comparison showing tiny oysters running far hotter metabolically than big ones, with important caveats. Plus Ariana Huffmyer's coral metabolomics and lipidomics integration, Grace's mussel DNA and qPCR work, and a busy week in the tank room.",
+  "show_notes": [
+    "Sublethal and lethal heat-priming experiment: one-week mortality check shows 57 to 100 percent mortality in all four groups, including controls, with conflicting and contextual literature (Hazel Abrahamson, Genefish WordPress)",
+    "Review and single-factor redesign of the September El Niño exposure pilot, where tank conditions drifted and El Niño-tank families collapsed by day 7 (Steven Roberts, Tumbling Oysters, reviewing Grace Crandall's pilot)",
+    "Resazurin life-stage metabolism comparison in Magallana gigas at 36 degrees Celsius: methods post and analysis, with 10 millimeter oysters showing much higher size-normalized metabolism and flagged setup confounds (Sam White's Notebook, assays run by Jake Balzer)",
+    "Aquilonastra sea star rearing setbacks from salinity swings, stabilized water, and plans to pilot the resazurin assay (Samuel Slutz, Genefish WordPress)",
+    "E5 Coral metabolomics and lipidomics across Acropora, Pocillopora, and Porites, showing species identity dominates and a boom-and-bust versus stress-tolerant spectrum (Ariana Huffmyer Lab Notebook)",
+    "December goals, mussel DNA extractions, and first qPCR results for the 2026 mussel samples (Grace Crandall's Notebook)",
+    "Tank room water chemistry checks and repairs (Jesse Lowe), shelf system re-plumbing (jbalzer5), and Goose Point batch 8 length processing (Christina Zhang), all on Genefish WordPress"
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Here's a puzzle from this week's notebooks. Hazel Abrahamson set up a heat experiment with four groups of oysters. One week after the big heat challenge, they went back to count. Between fifty-seven and one hundred percent of the oysters were dead. In every group. Including the group that never got heated at all."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Wait, including the control? That's the part that makes you put your coffee down."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Right? And it's not the only experiment this week where the stress swallowed the signal. So let's get into it."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Welcome to This Week in F-T-R, season ten, episode three. I'm Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And I'm Theo. We're covering December first through seventh. Five of the lab's seven notebooks had activity, and we've got heat stress that went too far, tiny oysters with outsized metabolism, coral lipids, mussel DNA, and a very busy tank room."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Let's start with Hazel's experiment, because it's a classic design. It's a factorial setup testing priming. Some oysters got a sublethal heat exposure first, one hour at thirty-seven degrees Celsius. Then later came what was meant to be a lethal challenge, one hour at forty-four degrees Celsius."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So the general idea of priming is that a mild stress might prepare an animal to handle a worse one later. And Hazel is looking at that through survival, glycogen, and gene expression."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Exactly. This week's post is the one-week mortality check after the lethal exposure. It follows Hazel's first and second exposure posts from November eighteenth and twenty-fifth. And mortality was high across all four groups, fifty-seven to one hundred percent, including the no-heat, no-heat control."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Which makes it really hard to see whether priming helped survival at all. If even the untreated animals are dying, there's not much room left for a protective effect to show up."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's how Hazel frames it too. The post doesn't explain why the controls died, so we shouldn't guess at a cause."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Fair. But the digest's literature search turned up something interesting. A twenty twenty-six study by Chen and colleagues, in Crassostrea angulata, used a similar control, sublethal, priming, and lethal design, and found priming significantly reduced gill tissue damage and cell death under lethal heat."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "So on paper that conflicts with Hazel's result. But the digest flags it as needing human verification. The endpoints differ, tissue damage versus whole-animal death, the species may differ, and exposure severity could differ. And the control mortality in Hazel's experiment may itself explain the gap."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "There's also a preprint from this lab, Baird and colleagues, not yet peer reviewed. Offspring of broodstock immune-primed with Poly I C had thirty-five percent lower mortality than controls at forty degrees, but seventeen percent higher mortality at forty-two degrees."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "So the benefit flipped as the heat went up."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Right. And that's a different kind of priming, immune rather than heat. But the digest suggests, and I'd call this speculative, that forty-four degrees might simply be beyond the range where priming can help."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And the experiment isn't over. Hazel plans to analyze glycogen across the four groups next, then follow up with quantitative PCR for gene expression. So the physiology could still tell a story even if survival can't."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Which brings us to our second case of a stress that overshot."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Over on Tumbling Oysters, Steven Roberts wrote reading notes on Grace Crandall's El Niño exposure pilot from September, which Grace summarized back in October. The plan was two tanks. The El Niño tank was targeted at twenty-six degrees Celsius, thirty practical salinity units, and weekly feeding. The control was eighteen degrees, twenty practical salinity units, and feeding three times a week."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And let me guess, the tanks didn't cooperate."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "They didn't hold their targets. They drifted in opposite directions, so the realized contrast was closer to twenty-one versus thirteen degrees, with a salinity spike in the El Niño tank on top of it."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And the oysters?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "All six families in the El Niño tank collapsed to near-zero survival by day seven. All six control families stayed above eighty-eight percent. The planned exposure was ten days, so the treatment was lethal well before the intended endpoint."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's a huge effect, but what caused it? Temperature, salinity, and feeding were all changed at once."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's Steven's point. They're all confounded. So the proposed follow-up is a single-factor design. One family, three temperatures, eighteen, twenty-two, and twenty-six degrees, two tanks each, thirty oysters per tank, fourteen days, daily counts, and continuous temperature and salinity logging."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And the explicit goal is graded mortality rather than total mortality. I love that, because it links straight back to Hazel. When everything dies, you can't compare anything. You want the dial set where some animals make it and some don't."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And that connection is ours, not the digest's, but it really is the lesson of the week. Okay, let's turn from death counts to metabolism."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The resazurin story."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sam White's notebook has two posts. The first, backdated to November twentieth, documents the setup. Jake Balzer ran three resazurin metabolic assays on Magallana gigas in three size classes, roughly ten, forty, and seventy millimeters, representing different life stages. Each went to thirty-six degrees Celsius for four hours, with fluorescence read every thirty minutes."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Quick refresher for listeners. Resazurin is a dye that living cells convert, and the change in fluorescence tracks metabolic activity. The lab's own validation paper, Huffmyer and colleagues, twenty twenty-six, titled From blue to pink, showed it correlates strongly with oxygen consumption in oysters and can detect temperature optima and family-level differences."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Then on December fourth, Sam posted the analysis. They used area under the curve, normalized by size, to compare the three groups."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And what came out?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The ten millimeter oysters had substantially higher size-normalized metabolism. About four point four times higher than the forty millimeter oysters, and about eight point five times higher than the seventy millimeter oysters, by geometric mean ratio. P values were at or below point zero zero four two across all tests."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So the tiny ones are burning bright. What about forty versus seventy?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "About one point nine times, but not consistently significant. P values ranged from point zero four seven to point five five depending on the method, and the result was sensitive to one outlier oyster in the forty millimeter group."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Okay, so the headline is strong, but I'm guessing there's a big caveat."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "There is, and Sam is upfront about it. Size class is confounded with assay setup. Different solution volumes, read timing, separate plates and blanks per group. The ten millimeter assay was read live in a twelve-well plate, while the forty and seventy millimeter assays sat at four degrees Celsius before reading. And the seventy millimeter shell areas were measured with hand-drawn ellipses rather than particle analysis."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So you can't attribute the difference to life stage alone. The digest notes the pattern looks consistent with metabolic scaling effects, but the validation paper doesn't test size scaling, so there's no direct literature confirmation either way."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The raw data are now organized in the oyster broodstock research and development repository for that cross-life-stage comparison, so this is a foundation to build on."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And resazurin is spreading to other animals. Samuel Slutz is rearing Aquilonastra sea stars, and after training on the assay back in early November, they plan to pilot it on survivors."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Survivors being the key word. Samuel's post is honestly titled Failures and Successes in Rearing So Far. An undetected salinity drop to around twenty-five parts per thousand during a water change caused significant mortality, compounded by nutrient-control issues after moving off the shared rack system."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And then an overcorrection, right?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Yes, a second mortality event from a high-salinity spike to forty parts per thousand. Samuel also notes how hard it is to tell when a sea star has died. Some decay visibly over time, others disintegrate within twenty-four hours."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's a real methods problem for anyone counting mortality. Good that it's written down."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The good news is water is now stable, thirty-one to thirty-three parts per thousand, zero ammonia and nitrite, steady pH and nitrate, and a tank cover to cut evaporation. Samuel plans to pilot resazurin on the survivors before scaling up with new stock after winter break."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Let's go to the reef."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana Huffmyer posted part one of a metabolomics and lipidomics analysis for the E5 Coral project, backdated to November twenty-ninth. It integrates a hundred forty-one metabolites and three hundred seventy-one lipid species across three coral genera, Acropora, Pocillopora, and Porites, sampled at four timepoints in Moorea."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So the big question is, what drives the differences? Season, or species?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Species, overwhelmingly. Using permutational multivariate analysis of variance, species identity dominated the compositional variance. Only Pocillopora showed a significant seasonal shift."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And then the lipid ratios get really interesting."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ariana looked at the ratio of triglycerides to free fatty acids. Acropora looks like it relies on active lipid mobilization, while Porites and Pocillopora favor stable lipid storage."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So Acropora is spending its reserves, the others are banking them."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That's a nice way to put it. And the correlation work backs it up. With Spearman correlations and a multi-block method called DIABLO, Acropora showed the tightest coupling between lipids and metabolites, four thousand two hundred sixty-one significant pairs, versus almost none in Porites."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Which fits a spectrum: Acropora on the boom-and-bust end, Porites on the stress-tolerant end. And this builds on the E5 Coral physiological-strategy paper."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "There's a nice cross-notebook thread too. Five days before, on November twenty-fourth, Steven applied a completely different approach, tensor decomposition plus elastic net, to the same E5 timeseries data."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Two lenses on one dataset. I'd love to see whether they agree. And from the literature, a twenty twenty-six study by Delgadillo-Ordoñez and colleagues found the lipidome and metabolome of Pocillopora verrucosa stayed fairly uniform across color morphs and locations. That's consistent with species, rather than finer-scale variation, being the main axis, though it's context, not direct confirmation."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Now, Grace Crandall had a full week beyond the El Niño review. Her December goals post lays out finishing the Chapter Two multi-species draft, including re-running DESeq2 with a low-gene-count cutoff and updating the differentially expressed gene results, plus mussel DNA and qPCR work, and finalizing her PhD proposal and scheduling her General Exam, alongside teaching assistant grading."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's a lot for one month."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And she's already moving. Grace logged a roughly seven-hour extraction session on sixteen F-H-L twenty twenty-six mussel whole-body samples plus two extraction blanks. Bullet Blender homogenization on twenty milligram subsamples, then a DNeasy spin-column protocol, eluting in three hundred microliters."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And there was a labeling hiccup?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "A labeling discrepancy, so she discarded some pre-weighed tubes rather than risk a sample mix-up."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Painful but correct. Losing a little prep time beats a sample swap you can't undo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Then the first qPCR results, plate eleven. The standard curve looks great: R squared of point nine nine, slope of negative three point three three, efficiency of ninety-nine point seven percent."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That's about as clean as it gets. So what's the catch?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Replicates at the lowest-copy dilution were poor and inconsistent, so Grace isn't sure whether the low-concentration results are real signal or noise. Next up, finishing the remaining extractions and plates, including shell swabs, and revisiting the standard curves from earlier runs."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Quick lightning round from the tank room?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Let's do it. Jesse Lowe ran mortality checks and water chemistry across the rack, blue, and yellow systems. Most were stable, but the water chemistry trial tank showed ammonia at point two five or higher, nitrite at point five, and nitrate above two hundred."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So that trial tank is a clear warning sign for water quality."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse also started replacing broken valves and tubing on the rack system and consolidated oysters from one yellow tank into another. And a post from the user jbalzer five swapped old white tubing for new blue tubing on the shelf system. One stubborn tube wouldn't come off and stayed put. They also discarded oysters stored in the cold room and rinsed the bins."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And the data pipeline?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Christina Zhang spent about three hours processing length measurements for Goose Point batch eight using the OysterMeasurer web tool, manually correcting the automated outputs. Steady work that keeps the growth tracking going."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And Megan Ewing and Kathleen Durkin had quiet weeks in their notebooks."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "So, Theo, what's your takeaway?"
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Calibration. Hazel and Grace both hit stresses so strong the comparison vanished, and Steven's redesign aims for graded mortality. Sam's analysis shows a big effect but is honest about confounds. And Samuel's salinity swings remind us how fragile a system can be. Some of the best notebook entries this week are the ones that say, here's what went wrong, and here's how we fix it."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Well said. That's This Week in F-T-R. Thanks to everyone who kept their notebooks open. I'm Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "I'm Theo. Keep your tanks stable and your controls alive. See you next week."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 9637,
+    "output_tokens": 10308
+  }
+}
