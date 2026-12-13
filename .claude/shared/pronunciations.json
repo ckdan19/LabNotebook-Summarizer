@@ -1,0 +1,24 @@
+{
+  "_about": "How the English TWIF podcast voice (Kokoro) should say names and terms it gets wrong. Applied at render time by podcast/speech.py; the written script is not changed. Keys match whole words, case-sensitively. A value is either a plain respelling (\"CQ\") or a Kokoro phoneme string wrapped in slashes (\"/ˈAbɹəhæmsən/\"). Phoneme symbols: https://github.com/hexgrad/misaki/blob/main/EN_PHONES.md. Leave a value empty to switch an entry off.",
+  "_unconfirmed": "These are best guesses nobody has confirmed with the person or by ear yet: Abrahamson, Huffmyer, gigas, resazurin. Fix or remove them, then take them off this list.",
+  "say": {
+    "Abrahamson": "/ˈAbɹəhæmsən/",
+    "Huffmyer": "/hˈʌfmIəɹ/",
+    "Magallana": "/mˌæɡəlˈɑnə/",
+    "gigas": "/ʤˈIɡəs/",
+    "Crassostrea": "/kɹæsˈɑstɹiə/",
+    "virginica": "/vəɹʤˈɪnɪkə/",
+    "resazurin": "/ɹɪzˈæzjəɹɪn/",
+    "Cq": "CQ",
+    "C q": "CQ",
+    "CpG": "CPG",
+    "C p G": "CPG",
+    "pH": "PH",
+    "p H": "PH",
+    "RNAseq": "RNA seek",
+    "RNA-seq": "RNA seek",
+    "DNase": "/dˌiˌɛnˈAz/",
+    "D-Nase": "/dˌiˌɛnˈAz/",
+    "RNase": "/ˌɑɹˌɛnˈAz/"
+  }
+}

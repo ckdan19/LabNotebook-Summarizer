@@ -11,6 +11,8 @@ from text_to_speech.audio import AudioSegment, write_wav
 from text_to_speech.digest import chunk_narration
 from text_to_speech.providers.base import SpeechProvider
 
+from .speech import TURN_PAUSE, fixed_pause
+
 DEFAULT_VOICES = {"HOST_A": "af_heart", "HOST_B": "am_michael"}
 
 # Per-language Kokoro settings. Kokoro's Spanish voices have a neutral accent; the
@@ -21,7 +23,6 @@ LANGUAGES = {
     "es": {"kokoro_lang": "e", "voices": {"HOST_A": "ef_dora", "HOST_B": "em_alex"},
            "album": "This Week in FTR (Español)", "id3_lang": "spa"},
 }
-TURN_PAUSE = 0.35  # seconds of silence between speakers
 CHUNK_PAUSE = 0.12  # seconds between chunks of one long turn
 MP3_BITRATE = "96k"
 
@@ -50,9 +51,13 @@ def render_script_wav(
     providers: Dict[str, SpeechProvider],
     *,
     chunk_chars: int = 400,
+    pause_for: Callable[[Dict[str, str], Dict[str, str]], float] = fixed_pause,
     progress: Optional[Callable[[int, int], None]] = None,
 ) -> int:
-    """Synthesize every turn in order into one mono WAV. Returns turns voiced."""
+    """Synthesize every turn in order into one mono WAV. Returns turns voiced.
+
+    ``pause_for(previous_turn, turn)`` gives the silence before each turn after the first.
+    """
     total = len(segments)
 
     def audio() -> Iterator[AudioSegment]:
@@ -64,7 +69,8 @@ def render_script_wav(
             for chunk_index, chunk in enumerate(chunk_narration(segment["text"], chunk_chars)):
                 voiced = provider.synthesize(chunk)
                 if rate is not None:
-                    yield _silence(CHUNK_PAUSE if chunk_index else TURN_PAUSE, rate)
+                    gap = CHUNK_PAUSE if chunk_index else pause_for(segments[index - 2], segment)
+                    yield _silence(gap, rate)
                 rate = voiced.sample_rate
                 yield voiced
 

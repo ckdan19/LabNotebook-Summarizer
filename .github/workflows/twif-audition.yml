@@ -1,0 +1,74 @@
+name: twif-audition
+
+# Voice a saved English TWIF script with Kokoro and keep the MP3s as a run artifact, so
+# voices, pronunciations (.claude/shared/pronunciations.json) and pauses can be compared by
+# ear. Manual only. It calls no API, uploads nothing to WordPress and commits nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "English script JSON to voice"
+        default: "podcast/scripts/TWIF-S10E01.json"
+      turns:
+        description: "Voice only the first N turns (blank = whole episode)"
+        required: false
+        default: "14"
+      voices_b:
+        description: "Kokoro voices to try for host B (Theo), space separated"
+        default: "am_michael am_fenrir am_puck am_echo am_eric am_liam am_onyx"
+      voice_a:
+        description: "Kokoro voice for host A (Maya)"
+        default: "af_heart"
+
+permissions:
+  contents: read
+
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install espeak-ng and ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends espeak-ng ffmpeg
+
+      - name: Cache Kokoro model weights
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-weights-${{ hashFiles('text_to_speech/requirements-kokoro.txt') }}
+          restore-keys: kokoro-weights-
+
+      - name: Create .venv-tts with Kokoro
+        run: |
+          python -m venv .venv-tts
+          .venv-tts/bin/python -m pip install --upgrade pip
+          .venv-tts/bin/python -m pip install -r text_to_speech/requirements-kokoro.txt
+
+      - name: Voice the script once per host B voice
+        env:
+          SCRIPT: ${{ inputs.script }}
+          TURNS: ${{ inputs.turns }}
+          VOICES_B: ${{ inputs.voices_b }}
+          VOICE_A: ${{ inputs.voice_a }}
+        run: |
+          stem="$(basename "$SCRIPT" .json)"
+          for voice in $VOICES_B; do
+            args=(render --script-file "$SCRIPT" --voice-a "$VOICE_A" --voice-b "$voice"
+                  --name "${stem}-${VOICE_A}-${voice}")
+            [ -n "$TURNS" ] && args+=(--turns "$TURNS")
+            .venv-tts/bin/python -m podcast "${args[@]}"
+          done
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: twif-audition
+          path: podcast/output/*.mp3
+          if-no-files-found: error

@@ -77,3 +77,8 @@ Paths are relative to the repository root.
 - `--digest PATH`, `--hosts A B`, `--voice-a` and `--voice-b` change the source digest,
   the host names and the English Kokoro voices. Spanish uses Kokoro's `ef_dora` and
   `em_alex` (neutral accent; the script's wording is Chilean).
+- If a name or term is mispronounced in the English audio, add it to
+  `.claude/shared/pronunciations.json` (a respelling, or Kokoro phonemes in slashes). It is
+  applied at render time; the script is not changed. Check it by ear with
+  `.venv-tts/bin/python -m podcast render --script-file <script.json> --turns N`, which
+  only writes an MP3 to `podcast/output/`, or with the manual `twif-audition` workflow.
