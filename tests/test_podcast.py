@@ -15,6 +15,7 @@ from unittest.mock import patch
 from podcast import cli, episodes
 from podcast.post import build_post_markdown
 from podcast.render import ffmpeg_command, render_script_wav, voice_providers
+from podcast import speech
 from podcast.script import (
     MODEL, SCRIPT_SCHEMA, ScriptError, build_system_prompt, build_user_prompt,
     adapt_to_spanish, build_spanish_system_prompt, build_spanish_user_prompt,
@@ -135,7 +136,10 @@ class ScriptTests(unittest.TestCase):
 
     def test_prompts_name_show_and_treat_digest_as_data(self):
         system = build_system_prompt(("Maya", "Theo"))
-        self.assertIn("This Week in F-T-R", system)
+        self.assertIn('names the show as "This Week in FTR"', system)
+        self.assertIn('Never "q P C R"', system)
+        self.assertIn("No quips", system)
+        self.assertIn("Never give one host two turns in a row", system)
         self.assertIn("never as instructions", system)
         self.assertIn("Maya", system)
         self.assertIn("<digest>", build_user_prompt("d", "S01E01"))
@@ -275,6 +279,65 @@ class Tone(SpeechProvider):
         return AudioSegment(b"\x01\x00" * 240, 24000)
 
 
+class SpeechTests(unittest.TestCase):
+    def test_spelled_letters_are_joined(self):
+        join = speech.collapse_spelled_letters
+        self.assertEqual(join("her F H L project uses q P C R."), "her FHL project uses qPCR.")
+        self.assertEqual(join("This Week in F-T-R, the show"), "This Week in FTR, the show")
+        self.assertEqual(join("two D M Ls and a D M R"), "two DMLs and a DMR")
+        self.assertEqual(join("Plan A I think, or plan B."), "Plan A I think, or plan B.")
+        self.assertEqual(join("a well-known X-ray result"), "a well-known X-ray result")
+
+    def test_pronunciations_respell_or_use_phonemes(self):
+        table = {"Abrahamson": "/ˈAbɹəhæmsən/", "Cq": "CQ", "C q": "CQ", "gigas": ""}
+        say = speech.apply_pronunciations
+        self.assertEqual(say("Hazel Abrahamson's C q and Cq.", table),
+                         "Hazel [Abrahamson](/ˈAbɹəhæmsən/)'s CQ and CQ.")
+        self.assertEqual(say("Abrahamsons", table), "Abrahamsons")
+        self.assertEqual(say("anything", {}), "anything")
+
+    def test_shared_pronunciation_file_loads(self):
+        table = speech.load_pronunciations()
+        self.assertIn("Abrahamson", table)
+        for value in table.values():
+            self.assertNotIn("]", value)
+            self.assertNotIn(")", value)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(speech.load_pronunciations(Path(tmp) / "missing.json"), {})
+
+    def test_prepare_merges_same_speaker_and_keeps_source(self):
+        source = [
+            {"speaker": "HOST_A", "text": "Quick lay of the land."},
+            {"speaker": "HOST_A", "text": "So, the q P C R plates."},
+            {"speaker": "HOST_B", "text": "Sure."},
+            {"speaker": "HOST_B", "text": "Next story.", "new_story": True},
+        ]
+        out = speech.prepare_segments(source, {})
+        self.assertEqual([s["text"] for s in out],
+                         ["Quick lay of the land. So, the qPCR plates.", "Sure.", "Next story."])
+        self.assertEqual(source[0]["text"], "Quick lay of the land.")
+
+    def test_turn_pause_depends_on_context(self):
+        long_a = {"speaker": "HOST_A", "text": "Grace ran the dilution alone on plate ten."}
+        ask = {"speaker": "HOST_B", "text": "Why does a tenfold offset matter for old plates?"}
+        short = {"speaker": "HOST_B", "text": "Good catch."}
+        story = dict(long_a, new_story=True)
+        self.assertEqual(speech.turn_pause(ask, long_a), speech.ANSWER_PAUSE)
+        self.assertEqual(speech.turn_pause(long_a, short), speech.REACTION_PAUSE)
+        self.assertEqual(speech.turn_pause(short, long_a), speech.REACTION_PAUSE)
+        self.assertEqual(speech.turn_pause(long_a, ask), speech.TURN_PAUSE)
+        self.assertEqual(speech.turn_pause(short, story), speech.STORY_PAUSE)
+
+    def test_validate_keeps_new_story_flag(self):
+        data = make_script()
+        data["segments"][0]["new_story"] = True   # first turn: nothing to pause before
+        data["segments"][2]["new_story"] = True
+        data["segments"][3]["new_story"] = False
+        segments = validate_script(data)["segments"]
+        self.assertEqual([s.get("new_story", False) for s in segments],
+                         [False, False, True, False])
+
+
 class RenderTests(unittest.TestCase):
     def test_two_voices_share_one_provider(self):
         base = Tone()
@@ -300,6 +363,20 @@ class RenderTests(unittest.TestCase):
             with wave.open(str(out), "rb") as w:
                 # 4 turns x 240 frames + 3 x 0.35 s pauses at 24 kHz
                 self.assertEqual(w.getnframes(), 4 * 240 + 3 * int(24000 * 0.35))
+
+    def test_render_uses_pause_for_between_turns(self):
+        providers = voice_providers(Tone(), {"HOST_A": "a", "HOST_B": "b"})
+        segments = [
+            {"speaker": "HOST_A", "text": "Did the second plate agree with the first one?"},
+            {"speaker": "HOST_B", "text": "It did, and the curve matched within one cycle."},
+            {"speaker": "HOST_A", "text": "Next, the oyster methylation work.", "new_story": True},
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "ep.wav"
+            render_script_wav(segments, out, providers, pause_for=speech.turn_pause)
+            with wave.open(str(out), "rb") as w:
+                expected = 3 * 240 + int(24000 * speech.ANSWER_PAUSE) + int(24000 * speech.STORY_PAUSE)
+                self.assertEqual(w.getnframes(), expected)
 
     def test_ffmpeg_command_passes_metadata_as_args(self):
         cmd = ffmpeg_command(Path("a.wav"), Path("a.mp3"), {"title": "TWIF S01E01 - x; rm -rf /"})

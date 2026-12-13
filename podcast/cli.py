@@ -4,6 +4,8 @@
     python -m podcast run --dry-run        # write the script only; no audio, no upload
     python -m podcast run                  # script -> MP3 -> upload -> live post
     python -m podcast spanish              # (re)make the Spanish edition of the latest episode
+    python -m podcast render --script-file podcast/scripts/TWIF-S10E01.json
+                                           # voice a saved English script to an MP3, nothing else
 
 Each episode is published twice: in English (category "podcast") and as a Chilean Spanish
 adaptation (category "podcast-es"). A Spanish failure never undoes the English episode.
@@ -22,7 +24,7 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Dict, List
 
-from . import episodes
+from . import episodes, speech
 from .post import build_post_markdown
 from .script import (DEFAULT_HOSTS, MODEL, ScriptError, adapt_to_spanish, generate_script,
                      validate_script, word_count)
@@ -130,7 +132,12 @@ def make_audio(script: Dict[str, Any], *, title: str, stem: str, language: str,
                            speed=args.speed)
     wav = OUTPUT_DIR / (stem + ".wav")
     mp3 = OUTPUT_DIR / (stem + ".mp3")
-    render_script_wav(script["segments"], wav, voice_providers(base, voices), progress=_progress)
+    segments, pause_for = script["segments"], speech.fixed_pause
+    if language == "en":
+        # Pronunciations, acronym clean-up and varied pauses are tuned for English only.
+        segments, pause_for = speech.prepare_segments(segments), speech.turn_pause
+    render_script_wav(segments, wav, voice_providers(base, voices), pause_for=pause_for,
+                      progress=_progress)
     if sys.stderr.isatty():
         print("", file=sys.stderr)
     minutes = duration_minutes(wav)
@@ -366,6 +373,21 @@ def cmd_spanish(args) -> int:
     return 0
 
 
+def cmd_render(args) -> int:
+    """Voice a saved English script to an MP3 in podcast/output/. Calls no API, uploads
+    nothing and records nothing: for comparing voices, pronunciations and pauses by ear."""
+    script = _load_script(args.script_file)
+    if args.turns:
+        script["segments"] = script["segments"][:args.turns]
+    stem = args.name or "{}-render".format(Path(args.script_file).stem)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    audio = make_audio(script, title=script["episode_title"], stem=stem, language="en",
+                       episode=0, args=args)
+    _emit({**_public(audio), "voice_a": args.voice_a or "default",
+           "voice_b": args.voice_b or "default", "turns": len(script["segments"])})
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python -m podcast", description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -405,13 +427,22 @@ def build_parser() -> argparse.ArgumentParser:
     es.add_argument("--hosts", nargs=2, default=list(DEFAULT_HOSTS), metavar=("A", "B"))
     es.add_argument("--speed", type=float, default=1.0)
     es.set_defaults(voice_a=None, voice_b=None)
+
+    render = sub.add_parser("render", help="voice a saved English script to an MP3 only")
+    render.add_argument("--script-file", required=True, help="English script JSON")
+    render.add_argument("--turns", type=int, help="voice only the first N turns")
+    render.add_argument("--name", help="output file stem (default: <script>-render)")
+    render.add_argument("--voice-a", help="Kokoro voice for host A (default af_heart)")
+    render.add_argument("--voice-b", help="Kokoro voice for host B (default am_michael)")
+    render.add_argument("--speed", type=float, default=1.0)
     return parser
 
 
 def main() -> None:
     args = build_parser().parse_args()
     try:
-        code = {"next": cmd_next, "run": cmd_run, "spanish": cmd_spanish}[args.command](args)
+        code = {"next": cmd_next, "run": cmd_run, "spanish": cmd_spanish,
+                "render": cmd_render}[args.command](args)
     except (PipelineError, ScriptError, OSError, ValueError, RuntimeError) as exc:
         _emit({"error": str(exc)})
         sys.exit(1)

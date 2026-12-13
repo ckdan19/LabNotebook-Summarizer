@@ -303,7 +303,17 @@ genefish.wordpress.com, because the token cannot create them.
 .venv-tts/bin/python -m podcast run --dry-run    # both scripts only (two API calls)
 .venv-tts/bin/python -m podcast run              # both editions -> MP3 -> upload -> live posts
 .venv-tts/bin/python -m podcast spanish --script-file TWIF-S10EXX.json   # retry the Spanish edition
+.venv-tts/bin/python -m podcast render --script-file podcast/scripts/TWIF-S10E01.json --voice-b am_fenrir --turns 14
+                                                 # voice a saved English script to an MP3 only
 ```
+
+How the English voices say things is tuned in two places. The script prompt in
+`podcast/script.py` asks for plain-spoken hosts, simple punctuation and abbreviations
+written normally (`qPCR`, not `q P C R`). `.claude/shared/pronunciations.json` lists names
+and terms Kokoro gets wrong, as a respelling or a phoneme string; `podcast/speech.py`
+applies it when the audio is rendered, so the archived script stays plain text. To compare
+voices or check a pronunciation by ear, use `podcast render` locally or run the manual
+`twif-audition` workflow, which keeps the MP3s as a run artifact and publishes nothing.
 
 Episode numbers come from `podcast/episodes.json`, which is committed after each
 publish; the Spanish post is recorded under the episode's `spanish` key. The scripts of
