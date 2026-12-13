@@ -1,6 +1,7 @@
 """Tests for the TWIF podcast pipeline. Stdlib only: the Claude client, Kokoro, ffmpeg,
 and the WordPress scripts are all faked."""
 
+import base64
 import io
 import json
 import tempfile
@@ -15,7 +16,7 @@ from unittest.mock import patch
 from podcast import cli, episodes
 from podcast.post import build_post_markdown
 from podcast.render import ffmpeg_command, render_script_wav, voice_providers
-from podcast import speech
+from podcast import gemini_tts, speech
 from podcast.script import (
     MODEL, SCRIPT_SCHEMA, ScriptError, build_system_prompt, build_user_prompt,
     adapt_to_spanish, build_spanish_system_prompt, build_spanish_user_prompt,
@@ -336,6 +337,96 @@ class SpeechTests(unittest.TestCase):
         segments = validate_script(data)["segments"]
         self.assertEqual([s.get("new_story", False) for s in segments],
                          [False, False, True, False])
+
+
+def gemini_wav_response(frames=480, channels=1):
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as w:
+        w.setnchannels(channels)
+        w.setsampwidth(2)
+        w.setframerate(24000)
+        w.writeframes(b"\x01\x00" * frames * channels)
+    data = base64.b64encode(buffer.getvalue()).decode()
+    return {"steps": [{"type": "thought"},
+                      {"type": "model_output", "content": [{"type": "audio", "data": data}]}]}
+
+
+class GeminiTests(unittest.TestCase):
+    HOSTS = {"HOST_A": "Maya", "HOST_B": "Theo"}
+    TURNS = [
+        {"speaker": "HOST_A", "text": "Grace found a tenfold offset in her curve."},
+        {"speaker": "HOST_B", "text": "How did she confirm it?"},
+        {"speaker": "HOST_A", "text": "Next, oyster methylation.", "new_story": True},
+    ]
+
+    def test_request_tags_each_turn_with_its_speaker(self):
+        body = gemini_tts.build_request(self.TURNS[:2], self.HOSTS,
+                                        {"HOST_A": "Aoede", "HOST_B": "Charon"},
+                                        "gemini-3.8-flash-tts", "calm")
+        self.assertEqual(body["model"], "gemini-3.8-flash-tts")
+        self.assertEqual(body["response_format"], {"type": "audio"})
+        content = body["input"][0]["content"]
+        self.assertEqual([c["annotations"][0]["speaker"] for c in content], ["Maya", "Theo"])
+        self.assertEqual(content[0]["annotations"][0]["style"], "calm")
+        self.assertEqual(body["generation_config"]["speech_config"], {"speakers": [
+            {"speaker": "Maya", "voice": "Aoede"}, {"speaker": "Theo", "voice": "Charon"}]})
+
+    def test_single_speaker_batch_uses_single_voice_config(self):
+        body = gemini_tts.build_request(self.TURNS[2:], self.HOSTS,
+                                        {"HOST_A": "Aoede", "HOST_B": "Charon"}, "m", "")
+        self.assertEqual(body["generation_config"]["speech_config"], [{"voice": "Aoede"}])
+        self.assertNotIn("style", body["input"][0]["content"][0]["annotations"][0])
+
+    def test_batches_break_at_new_story_and_size(self):
+        self.assertEqual([len(b) for b in gemini_tts.batch_turns(self.TURNS)], [2, 1])
+        self.assertEqual([len(b) for b in gemini_tts.batch_turns(self.TURNS[:2], max_chars=50)],
+                         [1, 1])
+
+    def test_decode_wav_stereo_and_raw_pcm(self):
+        self.assertEqual(len(gemini_tts.decode_audio(gemini_wav_response(480)).pcm16), 960)
+        self.assertEqual(len(gemini_tts.decode_audio(gemini_wav_response(480, 2)).pcm16), 960)
+        raw = {"steps": [{"content": [{"type": "audio",
+                                       "data": base64.b64encode(b"\x01\x00" * 10).decode()}]}]}
+        segment = gemini_tts.decode_audio(raw)
+        self.assertEqual((len(segment.pcm16), segment.sample_rate), (20, 24000))
+        with self.assertRaises(gemini_tts.GeminiError):
+            gemini_tts.decode_audio({"steps": []})
+
+    def test_render_joins_batches_and_needs_a_key(self):
+        sent = []
+
+        def post(body, key):
+            sent.append((body, key))
+            return gemini_wav_response(480)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "g.wav"
+            count = gemini_tts.render_gemini_wav(self.TURNS, out, hosts=self.HOSTS,
+                                                 api_key="k", post=post)
+            self.assertEqual(count, 2)
+            self.assertEqual([key for _body, key in sent], ["k", "k"])
+            with wave.open(str(out), "rb") as w:
+                self.assertEqual(w.getnframes(), 2 * 480 + int(24000 * gemini_tts.BATCH_PAUSE))
+            with patch.dict("os.environ", {}, clear=True):
+                with self.assertRaises(gemini_tts.GeminiError):
+                    gemini_tts.render_gemini_wav(self.TURNS, out, hosts=self.HOSTS, post=post)
+
+    def test_http_error_is_reported_without_the_key(self):
+        import urllib.error
+
+        def opener(request, timeout):
+            self.assertEqual(request.get_header("X-goog-api-key"), "secret-key")
+            raise urllib.error.HTTPError(request.full_url, 400, "Bad", {}, io.BytesIO(b"bad voice"))
+
+        with self.assertRaises(gemini_tts.GeminiError) as caught:
+            gemini_tts._post({}, "secret-key", opener=opener)
+        self.assertIn("HTTP 400", str(caught.exception))
+        self.assertIn("bad voice", str(caught.exception))
+        self.assertNotIn("secret-key", str(caught.exception))
+
+    def test_other_engines_skip_kokoro_phonemes(self):
+        table = speech.respellings_only({"Abrahamson": "/ˈAbɹəhæmsən/", "Cq": "CQ"})
+        self.assertEqual(table, {"Cq": "CQ"})
 
 
 class RenderTests(unittest.TestCase):

@@ -73,6 +73,11 @@ def spoken_text(text: str, table: Dict[str, str]) -> str:
     return apply_pronunciations(collapse_spelled_letters(text), table)
 
 
+def respellings_only(table: Dict[str, str]) -> Dict[str, str]:
+    """Drop Kokoro phoneme entries: other engines would read the phoneme markup aloud."""
+    return {k: v for k, v in table.items() if not (v.startswith("/") and v.endswith("/"))}
+
+
 def prepare_segments(segments: List[Dict], table: Optional[Dict[str, str]] = None) -> List[Dict]:
     """Return the turns as they should be voiced.
 
