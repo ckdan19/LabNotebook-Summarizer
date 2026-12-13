@@ -315,6 +315,13 @@ applies it when the audio is rendered, so the archived script stays plain text. 
 voices or check a pronunciation by ear, use `podcast render` locally or run the manual
 `twif-audition` workflow, which keeps the MP3s as a run artifact and publishes nothing.
 
+To compare speech engines, `podcast render --engine` also takes `gemini` (Google's Gemini
+TTS, which voices both hosts in one request; needs `GEMINI_API_KEY` and sends the script
+text to Google) and `chatterbox-nano` (one voice for both hosts). The manual `twif-bakeoff`
+workflow voices the same excerpt with all three and keeps the MP3s as artifacts; its Gemini
+job is skipped unless a `GEMINI_API_KEY` repository secret is set. Published episodes still
+use Kokoro.
+
 Episode numbers come from `podcast/episodes.json`, which is committed after each
 publish; the Spanish post is recorded under the episode's `spanish` key. The scripts of
 published editions are archived in `podcast/scripts/` and committed alongside it. A digest that

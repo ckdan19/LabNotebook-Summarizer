@@ -26,7 +26,7 @@ from typing import Any, Dict, List
 
 from . import episodes, speech
 from .post import build_post_markdown
-from .script import (DEFAULT_HOSTS, MODEL, ScriptError, adapt_to_spanish, generate_script,
+from .script import (DEFAULT_HOSTS, MODEL, SPEAKERS, ScriptError, adapt_to_spanish, generate_script,
                      validate_script, word_count)
 
 OUTPUT_DIR = episodes.REPO_ROOT / "podcast" / "output"
@@ -124,20 +124,40 @@ def make_audio(script: Dict[str, Any], *, title: str, stem: str, language: str,
     from .render import LANGUAGES, duration_minutes, encode_mp3, render_script_wav, voice_providers
 
     config = LANGUAGES[language]
-    voices = dict(config["voices"])
-    if language == "en":
-        voices["HOST_A"] = args.voice_a or voices["HOST_A"]
-        voices["HOST_B"] = args.voice_b or voices["HOST_B"]
-    base = create_provider("kokoro", voice=voices["HOST_A"], language=config["kokoro_lang"],
-                           speed=args.speed)
+    engine = getattr(args, "engine", "kokoro")
     wav = OUTPUT_DIR / (stem + ".wav")
     mp3 = OUTPUT_DIR / (stem + ".mp3")
-    segments, pause_for = script["segments"], speech.fixed_pause
-    if language == "en":
-        # Pronunciations, acronym clean-up and varied pauses are tuned for English only.
-        segments, pause_for = speech.prepare_segments(segments), speech.turn_pause
-    render_script_wav(segments, wav, voice_providers(base, voices), pause_for=pause_for,
-                      progress=_progress)
+    if engine == "kokoro":
+        voices = dict(config["voices"])
+        if language == "en":
+            voices["HOST_A"] = args.voice_a or voices["HOST_A"]
+            voices["HOST_B"] = args.voice_b or voices["HOST_B"]
+        base = create_provider("kokoro", voice=voices["HOST_A"], language=config["kokoro_lang"],
+                               speed=args.speed)
+        segments, pause_for = script["segments"], speech.fixed_pause
+        if language == "en":
+            # Pronunciations, acronym clean-up and varied pauses are tuned for English only.
+            segments, pause_for = speech.prepare_segments(segments), speech.turn_pause
+        render_script_wav(segments, wav, voice_providers(base, voices), pause_for=pause_for,
+                          progress=_progress)
+    else:
+        # Engine comparison (`podcast render --engine ...`), English only. Kokoro phoneme
+        # markup would be read aloud by other engines, so only plain respellings apply.
+        table = speech.respellings_only(speech.load_pronunciations())
+        segments = speech.prepare_segments(script["segments"], table)
+        if engine == "gemini":
+            from . import gemini_tts
+            voices = {k: v for k, v in (("HOST_A", args.voice_a), ("HOST_B", args.voice_b)) if v}
+            gemini_tts.render_gemini_wav(
+                segments, wav, hosts=dict(zip(SPEAKERS, args.hosts)), voices=voices,
+                model=args.tts_model or gemini_tts.DEFAULT_MODEL, progress=_progress)
+        elif engine == "chatterbox-nano":
+            # One built-in voice: both hosts sound the same. This samples voice quality only.
+            provider = create_provider("chatterbox-nano")
+            render_script_wav(segments, wav, {speaker: provider for speaker in SPEAKERS},
+                              pause_for=speech.turn_pause, progress=_progress)
+        else:
+            raise PipelineError("Unknown engine: {}".format(engine))
     if sys.stderr.isatty():
         print("", file=sys.stderr)
     minutes = duration_minutes(wav)
@@ -374,8 +394,9 @@ def cmd_spanish(args) -> int:
 
 
 def cmd_render(args) -> int:
-    """Voice a saved English script to an MP3 in podcast/output/. Calls no API, uploads
-    nothing and records nothing: for comparing voices, pronunciations and pauses by ear."""
+    """Voice a saved English script to an MP3 in podcast/output/. Uploads nothing and
+    records nothing: for comparing engines, voices, pronunciations and pauses by ear.
+    Only ``--engine gemini`` calls an outside API (it needs GEMINI_API_KEY)."""
     script = _load_script(args.script_file)
     if args.turns:
         script["segments"] = script["segments"][:args.turns]
@@ -383,7 +404,7 @@ def cmd_render(args) -> int:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     audio = make_audio(script, title=script["episode_title"], stem=stem, language="en",
                        episode=0, args=args)
-    _emit({**_public(audio), "voice_a": args.voice_a or "default",
+    _emit({**_public(audio), "engine": args.engine, "voice_a": args.voice_a or "default",
            "voice_b": args.voice_b or "default", "turns": len(script["segments"])})
     return 0
 
@@ -432,8 +453,12 @@ def build_parser() -> argparse.ArgumentParser:
     render.add_argument("--script-file", required=True, help="English script JSON")
     render.add_argument("--turns", type=int, help="voice only the first N turns")
     render.add_argument("--name", help="output file stem (default: <script>-render)")
-    render.add_argument("--voice-a", help="Kokoro voice for host A (default af_heart)")
-    render.add_argument("--voice-b", help="Kokoro voice for host B (default am_michael)")
+    render.add_argument("--engine", choices=["kokoro", "gemini", "chatterbox-nano"],
+                        default="kokoro")
+    render.add_argument("--voice-a", help="voice for host A (Kokoro af_heart, Gemini Aoede)")
+    render.add_argument("--voice-b", help="voice for host B (Kokoro am_michael, Gemini Charon)")
+    render.add_argument("--tts-model", help="Gemini TTS model (default gemini-3.8-flash-tts)")
+    render.add_argument("--hosts", nargs=2, default=list(DEFAULT_HOSTS), metavar=("A", "B"))
     render.add_argument("--speed", type=float, default=1.0)
     return parser
 
@@ -444,6 +469,7 @@ def main() -> None:
         code = {"next": cmd_next, "run": cmd_run, "spanish": cmd_spanish,
                 "render": cmd_render}[args.command](args)
     except (PipelineError, ScriptError, OSError, ValueError, RuntimeError) as exc:
+        # GeminiError and ProviderUnavailable are RuntimeErrors.
         _emit({"error": str(exc)})
         sys.exit(1)
     sys.exit(code or 0)
