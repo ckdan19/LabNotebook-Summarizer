@@ -1,0 +1,235 @@
+{
+  "episode_title": "La resazurina sale a terreno y se queda corta",
+  "description": "Ariana Huffmyer pone a prueba si las curvas metabólicas de resazurina pueden predecir el desempeño de cincuenta familias de ostras en tres sitios de terreno, y no encuentra un vínculo robusto después de la corrección y la validación cruzada. Además, parte una nueva corrida de fenotipado con resazurina en la sala de estanques, Grace Crandall termina las extracciones de ADN de mejillones para el proyecto FHL dos mil veintiséis y Jesse Lowe registra la mantención de los estanques y la química del agua.",
+  "show_notes": [
+    "Las características de las curvas de resazurina no predicen de forma robusta la sobrevivencia, el peso de la carne ni el tamaño en terreno en cincuenta familias de ostras de VIMS, con una tensión frente al artículo de validación del propio laboratorio. Cuaderno de Ariana Huffmyer.",
+    "Parte un nuevo protocolo de fenotipado predictivo con resazurina en una placa de doce pocillos con ostras pequeñas. elight29 con Sam White y Steven Roberts, blog Genefish.",
+    "Último lote de extracciones de ADN de mejillones de cuerpo completo para el proyecto FHL dos mil veintiséis, con qPCR y controles de inhibición como próximos pasos. Cuaderno de Grace Crandall.",
+    "Mantención de estanques, biofiltros nuevos y mala calidad del agua en los estanques del ensayo de química del agua. Jesse Lowe, blog Genefish.",
+    "El laboratorio invita a votar por las voces y los motores de voz de este podcast. Blog Genefish."
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Esta semana, Ariana Huffmyer puso a prueba si un ensayo rápido de metabolismo en el laboratorio podía predecir cómo les va a las familias de ostras en terreno. Con cincuenta familias y tres sitios, por ahora la respuesta es no. Bienvenidos a This Week in efe te erre, en la edición en español, donde repasamos lo que entró a los cuadernos abiertos del Roberts Lab en los últimos siete días. Yo soy Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y yo soy Theo. Fue una semana más tranquila: tres de siete cuadernos tuvieron publicaciones nuevas. Tenemos ese resultado con resazurina, una nueva corrida de resazurina en la sala de estanques, a Grace Crandall terminando extracciones de a de ene de mejillones, y química del agua de parte de Jesse Lowe."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Partamos con el post de Ariana. La resazurina es un colorante cuya fluorescencia cambia a medida que las células vivas lo metabolizan. El laboratorio la ha estado usando como un indicador rápido de la tasa metabólica del organismo completo en ostras.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La pregunta acá es bien práctica. Si un ensayo corto de laboratorio pudiera decirte qué familias van a sobrevivir y crecer bien en terreno, los criadores podrían evaluar muchísimos más animales. ¿Con qué datos trabajó Ariana?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Los datos vienen de ensayos de familias del dos mil veinticinco con el Virginia Institute of Marine Science, conocido por su sigla ve i eme ese. Eran cincuenta familias de ostras. Cada familia tiene registros de terreno de tres sitios que difieren en salinidad y en presión de enfermedades."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Las mediciones de terreno fueron sobrevivencia, peso de la carne y tamaño. Por el lado del laboratorio, Ariana extrajo características de las curvas metabólicas de resazurina. Entonces la prueba es si alguna característica de la curva calza con algún resultado en terreno."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Antes de hacer las pruebas, Ariana eliminó las características redundantes y sacó a una familia atípica. Igual quedaron ciento ochenta correlaciones entre características de las curvas y métricas de terreno. Con tantas pruebas, algunas van a salir significativas solo por azar."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Por eso importa el paso de corrección. Ariana usó una corrección por tasa de falsos descubrimientos, o efe de erre por su sigla en inglés, que controla la proporción de falsos positivos entre muchas pruebas. ¿Cómo aguantaron las correlaciones?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Ninguna de las ciento ochenta pasó la corrección. El valor corregido más pequeño fue cero coma dieciséis, harto por encima de los umbrales de significancia convencionales. O sea, ninguna característica por sí sola mostró un vínculo confiable con el desempeño en terreno."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La correlación es un ángulo, pero lo que de verdad usaría un programa de mejoramiento es la predicción. ¿Ariana probó la predicción directamente?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sí, con una validación cruzada anidada que deja una familia fuera. Se entrena un modelo sin una familia y después se le pide que prediga esa familia que quedó afuera. Su precisión se compara con simplemente usar el promedio del grupo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Es una prueba exigente, porque el modelo nunca ve la familia con la que lo evalúan. ¿Cuántas veces la resazurina le ganó al promedio del grupo?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Lo hizo mejor en solo dos de veinte grupos. La mejor capacidad predictiva fue cero coma cero siete, una mejora muy chica respecto al promedio. Ariana concluye que la resazurina todavía no predice de forma robusta el desempeño en terreno."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La palabra todavía parece importante en esa conclusión. ¿Hubo algo en los datos que valiera la pena seguir mirando?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hubo una tendencia. En las familias de alta salinidad en el sitio Lewisetta, una mayor actividad metabólica iba de la mano con un menor rendimiento de carne y un menor peso de la carne. La correlación fue de alrededor de menos cero coma cinco."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ariana advierte que esta tendencia no pasó la corrección y no ha sido verificada. Si llegara a confirmarse, una posible lectura sería un compromiso entre el metabolismo y el crecimiento del tejido. Por ahora, eso es pura especulación."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Un detalle más del post tiene que ver con el uso de inteligencia artificial. La insignia de Ariana dice nivel cero, o sea, nada. Ariana también aclara que parte del código se adaptó de proyectos anteriores que incluían código generado con inteligencia artificial."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La búsqueda bibliográfica del resumen semanal encontró un artículo que hay que leer junto con este resultado. Es un artículo del propio laboratorio. ¿Qué reportaba?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Es Huffmyer y colegas, dos mil veintiséis, titulado en inglés From blue to pink, que se podría traducir como Del azul al rosado: la resazurina como indicador de alto rendimiento de la tasa metabólica en ostras. Steven Roberts es coautor. El trabajo validó la fluorescencia de la resazurina contra el consumo de oxígeno en Crassostrea gigas y Crassostrea virginica."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ese artículo también analizó las mismas cincuenta familias de ve i eme ese. Reportó que sus tasas metabólicas estaban correlacionadas significativamente con el desempeño predicho en terreno. A primera vista, eso choca con el resultado de esta semana."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El resumen marca este conflicto como algo que necesita verificación humana. El artículo usó una medida compuesta de desempeño predicho. El análisis de esta semana usó resultados de terreno medidos directamente, cada uno probado por separado y con corrección."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Entonces puede que los dos análisis no estén haciendo la misma pregunta. Un solo puntaje compuesto, probado sin corrección, es una vara mucho más baja que ciento ochenta comparaciones corregidas una por una. Para reconciliarlos se necesita gente que conozca bien ambos conjuntos de datos."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Esa comparación importa porque el laboratorio sigue poniéndole esfuerzo al ensayo. Esta misma semana, en el blog Genefish, alguien del laboratorio que publica como elight veintinueve partió con un protocolo de fenotipado predictivo usando resazurina."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Este es un lote de ostras vivas distinto al del análisis de Ariana. ¿Cómo fue el montaje?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Con ayuda de Sam White, elight veintinueve armó una placa de doce pocillos. Once pocillos tenían ostras de unos diez milímetros de largo, y uno era un blanco. La solución de resazurina se preparó siguiendo el procedimiento operativo estándar del laboratorio."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El blanco entrega una línea base de fluorescencia sin un animal en el pocillo. ¿Cuánto duraron las lecturas?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La fluorescencia y la temperatura se revisaron cada treinta minutos durante unas cuatro horas. Quien escribió el post tuvo que irse a mitad de camino, así que Sam y Steven Roberts completaron las últimas lecturas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Para quien escribió el post, el protocolo fue bastante directo en general, pero las convenciones para nombrar archivos y algunas instrucciones resultaron confusas. Ese comentario sirve harto, porque un protocolo de tamizaje tiene que funcionar para quienes lo corren por primera vez."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Si lo juntamos con el post de Ariana, la pregunta abierta es el vínculo con los resultados en terreno. La nueva corrida todavía no aborda eso, y el post no dice cómo se va a evaluar este lote más adelante."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Pasemos al cuaderno de Grace Crandall. Grace terminó el segundo y último lote de extracciones de a de ene de mejillones para el proyecto efe hache ele dos mil veintiséis, con base en los Friday Harbor Laboratories.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Esto continúa el primer lote que Grace registró el seis de diciembre. El lote final fue de dieciséis muestras más dos blancos. Todas las muestras eran de tejido de mejillón de cuerpo completo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Las extracciones de cuerpo completo implican harto tejido por muestra. ¿Cómo fue el flujo de trabajo?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El tejido se homogeneizó en un Bullet Blender y después pasó por un protocolo de columnas de centrifugación DNeasy. Todo el proceso tomó unas siete horas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Después Grace cuantificó el a de ene en un fluorómetro Qubit. ¿Cómo salieron los rendimientos?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Casi todas las muestras recuperaron a de ene, entre unos cuatro y cincuenta y ocho nanogramos por microlitro. Los dos blancos dieron valores demasiado bajos para medirse, que es justo lo que Grace esperaba. Que los blancos salgan limpios es un control básico de que la extracción no introdujo contaminación."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Los próximos pasos incluyen averiguar si el a de ene de tejido de cuerpo completo muestra inhibición de la pe ce erre. ¿Por qué esto sería una preocupación específica acá?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El post no explica el razonamiento. Una razón probable es que el tejido de cuerpo completo puede arrastrar, durante la extracción, sustancias que interfieren con la pe ce erre, pero eso es especulación. Grace también planea correr las tres placas restantes de pe ce erre cuantitativa, o cu pe ce erre."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace además va a pedir más be ese a, que es albúmina de suero bovino. La be ese a se suele agregar a las reacciones de pe ce erre para reducir la inhibición, así que los dos pasos podrían estar relacionados. El post no los conecta directamente, así que eso es una suposición."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Nuestra siguiente historia viene de la sala de estanques. Jesse Lowe publicó un registro de mantención en el blog Genefish, junto con lecturas de química del agua de varios estanques.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Los registros de rutina son fáciles de pasar por alto, pero la calidad del agua afecta todos los experimentos que se hacen en esos estanques. ¿En qué consistió la mantención?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse revisó la mortalidad en todos los estanques. Al estanque azul de la izquierda se le hizo un cambio completo de agua y se le puso una bolsa filtrante nueva. Jesse también agregó filtros nuevos y un sistema de biofiltro a los estanques amarillos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El post describe lecturas que variaban harto de un estanque a otro. ¿Cuáles se veían estables?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Los estanques azules estaban estables. La salinidad era de treinta partes por mil, y el pe hache andaba entre siete coma ocho y ocho coma cero. El amoníaco y el nitrito estaban los dos en cero."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Las ostras del ensayo de química del agua estaban en otra situación. ¿Qué mostraron esas lecturas?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La calidad de su agua era mala. El pe hache era siete coma seis y la alcalinidad marcó cero. El amoníaco y el nitrito estaban elevados, y el nitrato estaba por sobre doscientos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El post no dice si esas condiciones son parte del diseño del ensayo o un problema que hay que arreglar. Cualquiera que use datos de esos animales querría saber cuál de las dos cosas es."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Un último tema del blog Genefish tiene que ver con este programa. Después de comentarios de que el primer episodio sonaba robótico, con un ritmo raro y errores de pronunciación, el equipo revisó el estilo de los guiones y la forma de manejar los nombres y las abreviaturas.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Hay dos decisiones todavía abiertas, y se puede votar en ambas. Una compara siete voces candidatas para el rol de Theo, y la otra compara cuatro combinaciones de motor de voz y voz. También existe la opción de que lean personas en lugar de voces sintéticas."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Los resultados y la decisión final se van a publicar después. El post de votación está en el blog Genefish para quien quiera dar su opinión."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "En resumen, el nuevo análisis de Ariana Huffmyer no encontró un vínculo robusto entre las características de las curvas de resazurina y el desempeño en terreno en cincuenta familias de ve i eme ese. Eso está en tensión con la validación publicada del propio laboratorio, y el resumen marca la comparación para revisión humana.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Mientras tanto, elight veintinueve, Sam White y Steven Roberts corrieron una nueva placa de fenotipado con resazurina. Grace Crandall terminó las extracciones de mejillones de efe hache ele y ahora pasa a la cu pe ce erre y a los controles de inhibición. Jesse Lowe mantuvo los estanques funcionando y registró mala calidad del agua en los estanques del ensayo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Gracias por escuchar This Week in efe te erre. Yo soy Theo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Y yo soy Maya. Volvemos la próxima semana con más de los cuadernos abiertos del laboratorio."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 6320,
+    "output_tokens": 13261
+  }
+}

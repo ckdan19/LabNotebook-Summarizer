@@ -60,6 +60,26 @@
         "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e03-es.mp3",
         "minutes": 16.0
       }
+    },
+    {
+      "season": 10,
+      "episode": 4,
+      "title": "TWIF S10E04 - Resazurin Meets the Field and Comes Up Short",
+      "digest": "full-lab-digest-2026-12-15-7d.md",
+      "published": "2026-12-16",
+      "status": "publish",
+      "post_url": "https://genefish.wordpress.com/2026/12/16/twif-s10e04-resazurin-meets-the-field-and-comes-up-short/",
+      "post_id": 10271,
+      "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e04.mp3",
+      "minutes": 11.5,
+      "spanish": {
+        "title": "TWIF S10E04 (Espa\u00f1ol) - La resazurina sale a terreno y se queda corta",
+        "status": "publish",
+        "post_url": "https://genefish.wordpress.com/2026/12/16/twif-s10e04-espanol-la-resazurina-sale-a-terreno-y-se-queda-corta/",
+        "post_id": 10272,
+        "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e04-es.mp3",
+        "minutes": 11.5
+      }
     }
   ]
 }

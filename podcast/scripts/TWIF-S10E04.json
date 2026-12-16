@@ -1,0 +1,235 @@
+{
+  "episode_title": "Resazurin Meets the Field and Comes Up Short",
+  "description": "Ariana Huffmyer tests whether resazurin metabolic curves can predict how fifty oyster families perform at three field sites, and finds no robust link after correction and cross validation. Meanwhile a new resazurin phenotyping run begins in the tank room, Grace Crandall wraps up mussel DNA extractions for the FHL 2026 project, and Jesse Lowe logs tank maintenance and water chemistry.",
+  "show_notes": [
+    "Resazurin curve features do not robustly predict field survival, meat weight, or size across fifty VIMS oyster families, with a literature tension against the lab's own validation paper. Ariana Huffmyer's notebook.",
+    "A new resazurin predictive phenotyping protocol begins on a twelve well plate of small oysters. elight29 with Sam White and Steven Roberts, Genefish blog.",
+    "Final batch of whole body mussel DNA extractions for the FHL 2026 project, with qPCR and inhibition checks next. Grace Crandall's notebook.",
+    "Tank maintenance, new biofilters, and poor water quality in the water chemistry trial tanks. Jesse Lowe, Genefish blog.",
+    "The lab asks listeners to vote on voices and speech engines for this podcast. Genefish blog."
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "This week, Ariana Huffmyer tested whether a quick lab metabolism assay could predict how oyster families perform in the field. Across fifty families and three sites, the answer so far is no. Welcome to This Week in FTR, where we walk through what went into the Roberts Lab's open notebooks over the past seven days. I'm Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And I'm Theo. It was a quieter week, with three of seven notebooks showing new posts. We have that resazurin result, a new resazurin run in the tank room, Grace Crandall finishing mussel DNA extractions, and water chemistry from Jesse Lowe."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Let's start with Ariana's post. Resazurin is a dye whose fluorescence changes as living cells metabolize it. The lab has been using it as a fast proxy for whole organism metabolic rate in oysters.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The question here is a practical one. If a short lab assay could tell you which families will survive and grow well in the field, breeders could screen far more animals. What data did Ariana work with?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The data come from 2025 family trials with the Virginia Institute of Marine Science, or VIMS. There were fifty oyster families. Each family has field records from three sites that differ in salinity and disease pressure."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The field measures were survival, meat weight, and size. On the lab side, Ariana pulled features out of the resazurin metabolic curves. So the test is whether any curve feature lines up with any field outcome."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Before testing, Ariana removed redundant features and dropped one outlier family. That still left one hundred eighty correlations between curve features and field metrics. With that many tests, some will look significant by chance alone."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That is why the correction step matters. Ariana used a false discovery rate correction, or FDR, which controls the share of false positives across many tests. How did the correlations hold up?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "None of the one hundred eighty survived the correction. The smallest corrected value was zero point one six, well above conventional significance thresholds. So no single curve feature showed a reliable link to field performance."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Correlation is one angle, but prediction is what a breeding program would actually use. Did Ariana test prediction directly?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Yes, with nested leave one family out cross validation. A model is trained without one family, then asked to predict that held out family. Its accuracy is compared against simply using the group mean."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That is a demanding test, because the model never sees the family it is scored on. How often did resazurin beat the group mean?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "It did better in only two of twenty groups. The best predictive skill was zero point zero seven, a very small improvement over the mean. Ariana concludes that resazurin does not yet robustly predict field performance."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The word yet seems important in that conclusion. Was there anything in the data that looked worth following up?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "There was one trend. In high salinity families at the Lewisetta site, higher metabolic activity went along with lower meat yield and meat weight. The correlation was about negative zero point five."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ariana flags that this trend did not survive correction and has not been verified. If it did hold up, one possible reading is a tradeoff between metabolism and tissue growth. That is only speculation at this point."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "One more detail from the post concerns AI use. Ariana's badge reads level zero, meaning none. Ariana also notes that some code was adapted from earlier projects that included AI generated code."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The digest's literature search turned up a paper that this result needs to be read alongside. It is a paper from the lab itself. What did it report?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "It is Huffmyer and colleagues, 2026, titled From blue to pink, resazurin as a high throughput proxy for metabolic rate in oysters. Steven Roberts is a coauthor. It validated resazurin fluorescence against oxygen consumption in Crassostrea gigas and Crassostrea virginica."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That paper also looked at the same fifty VIMS families. It reported that their metabolic rates were significantly correlated with predicted field performance. On its face, that conflicts with this week's result."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The digest marks this conflict as needing human verification. The paper used a composite predicted performance measure. This week's analysis used directly measured field outcomes, each tested separately with correction."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "So the two analyses may not be asking the same question. A single composite score tested without correction is a much lower bar than one hundred eighty individually corrected comparisons. Reconciling them needs people who know both datasets well."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "That comparison matters because the lab is still putting effort into the assay. On the Genefish blog this same week, a lab member posting as elight29 started a predictive phenotyping protocol using resazurin."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "This is a separate batch of live oysters from the ones in Ariana's analysis. What did the setup look like?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "With help from Sam White, elight29 set up a twelve well plate. Eleven wells held oysters about ten millimeters long, and one well was a blank. The resazurin solution was prepared following the lab's standard operating procedure."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The blank gives a fluorescence baseline without an animal in the well. How long did the readings run?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Fluorescence and temperature were checked every thirty minutes for roughly four hours. The author had to leave partway through, so Sam and Steven Roberts completed the later readings."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The author found the protocol largely straightforward, but noted that file naming conventions and some instructions were confusing. That feedback is useful, since a screening protocol needs to work for people running it for the first time."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Taken together with Ariana's post, the open question is the link to field outcomes. The new run does not address that yet, and the post does not say how this batch will be evaluated later."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Let's move to Grace Crandall's notebook. Grace finished the second and final batch of mussel DNA extractions for the FHL 2026 project, based at Friday Harbor Laboratories.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "This continues the first batch Grace logged on December sixth. The final batch was sixteen samples plus two blanks. All of the samples were whole body mussel tissue."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Whole body extractions involve a lot of tissue per sample. What did the workflow look like?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Tissue was homogenized in a Bullet Blender, then run through a DNeasy spin column protocol. The whole process took roughly seven hours."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace then quantified the DNA on a Qubit fluorometer. How did the yields come out?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Nearly all samples recovered DNA, ranging from about four to fifty eight nanograms per microliter. Both blanks read too low to measure, which is what Grace expected. Clean blanks are a basic check that the extraction did not introduce contamination."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The next steps include finding out whether whole body tissue DNA shows PCR inhibition. Why would that be a specific concern here?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The post does not explain the reasoning. One likely reason is that whole body tissue can carry substances through extraction that interfere with PCR, but that is speculation. Grace also plans to run the three remaining quantitative PCR, or qPCR, plates."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace is also ordering more BSA, which is bovine serum albumin. BSA is often added to PCR reactions to reduce inhibition, so the two steps may be related. The post does not connect them directly, so that is a guess."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Our next story comes from the tank room. Jesse Lowe posted a maintenance log on the Genefish blog, along with water chemistry readings from several tanks.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Routine logs are easy to skip, but water quality affects every experiment run in those tanks. What did the maintenance involve?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Jesse did mortality checks across all tanks. The left blue tank got a full water change and a new filter bag. Jesse also added new filters and a biofilter system to the yellow tanks."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The post describes readings that varied widely from tank to tank. Which tanks looked stable?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The blue tanks were stable. Salinity was thirty parts per thousand, and pH was about seven point eight to eight point zero. Ammonia and nitrite were both zero."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The oysters in the water chemistry trial were in a different situation. What did those readings show?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Their water quality was poor. The pH was seven point six and alkalinity read zero. Ammonia and nitrite were elevated, and nitrate was above two hundred."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The post does not say whether those conditions are part of the trial design or a problem to fix. Anyone using data from those animals would want to know which it is."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "One last item from the Genefish blog concerns this show. After feedback that the first episode sounded robotic, with odd pacing and mispronunciations, the team revised the script style and how names and abbreviations are handled.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Two decisions are still open, and readers can vote on both. One compares seven candidate voices for the Theo host role, and the other compares four speech engine and voice pairs. There is also an option to use human readers instead."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Results and the final decision will be posted afterward. The voting post is on the Genefish blog for anyone who wants to weigh in."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "To sum up, Ariana Huffmyer's reanalysis found no robust link between resazurin curve features and field performance in fifty VIMS families. That sits in tension with the lab's published validation, and the digest flags the comparison for human review.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Meanwhile, elight29, Sam White, and Steven Roberts ran a new resazurin phenotyping plate. Grace Crandall finished the FHL mussel extractions and is moving on to qPCR and inhibition checks. Jesse Lowe kept the tanks running and logged poor water quality in the trial tanks."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Thanks for listening to This Week in FTR. I'm Theo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "And I'm Maya. We will be back next week with more from the lab's open notebooks."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 5234,
+    "output_tokens": 11982
+  }
+}
