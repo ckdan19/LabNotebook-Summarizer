@@ -1,6 +1,7 @@
 {
-  "last_run_date": "2026-12-11",
+  "last_run_date": "2026-12-15",
   "connected_urls": [
+    "https://genefish.wordpress.com/2026/12/15/mitopotential-measurements-between-heated-vs-room-temp/",
     "https://genefish.wordpress.com/2026/12/10/tank-room-shore-room-and-water-chemistry-trials-6/",
     "https://genefish.wordpress.com/2026/12/03/12-02-mortality-checks-in-sublethal-lethal-experiment/",
     "https://genefish.wordpress.com/2026/12/03/failures-and-successes-in-rearing-so-far/",
@@ -255,6 +256,11 @@
       "date": "2026-12-11",
       "status": "publish",
       "url": "https://genefish.wordpress.com/2026/12/11/daily-literature-connections-2026-12-11/"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "publish",
+      "url": "https://genefish.wordpress.com/2026/12/15/daily-literature-connections-2026-12-15/"
     }
   ]
 }
