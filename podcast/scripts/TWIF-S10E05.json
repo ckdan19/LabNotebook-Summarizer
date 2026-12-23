@@ -1,0 +1,222 @@
+{
+  "episode_title": "When Well Volume Changes the Resazurin Readout",
+  "description": "Sam White finds that assay volume, not oyster size, drove a large difference in resazurin fluorescence, while Steven Roberts runs the assay on Texas oysters and a protocol review flags tracking gaps. Christina Zhang shows heat stress depolarizes mitochondria in oyster hemocytes, and Grace Crandall pushes the multispecies sea star wasting disease analysis toward final figures.",
+  "show_notes": [
+    "Resazurin assay methods, including a plate format and volume comparison, a Texas oyster seed and adult run, and a pilot review of the cross lab predictive phenotyping protocol. Notebooks of Sam White and Steven Roberts, with Eliza and a related post from Ariana Huffmyer.",
+    "Heat stress at 36 degrees Celsius increases mitochondrial depolarization and cell death in oyster hemocytes, the first applied use of the MitoPotential kit. Christina Zhang on the genefish blog.",
+    "Multispecies sea star wasting disease analysis across Pycnopodia, Pisaster, and Dermasterias, with reruns of gene expression, enrichment, and orthogroup figures. Grace Crandall's notebook, with links to Steven Roberts and Sam White on Vibrio pectenicida.",
+    "Shorter items, including the gannet sequence data inventory and El Niño pilot notes from Steven Roberts, tank room water chemistry from Jesse Lowe, and Westcott 9 measurements from Christina Zhang."
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "This week, Sam White showed that the volume of liquid in a resazurin well changed fluorescence readings by 1.9 to 2.5 times, even with oysters of the same size. That result matters for anyone comparing oysters with this assay. Welcome to This Week in FTR, I'm Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "And I'm Theo. This week we cover resazurin work from Sam and Steven, a heat stress result in oyster blood cells from Christina Zhang, and Grace Crandall's sea star wasting disease analysis as it moves toward a paper."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Let's start with resazurin. Resazurin is a dye that living tissue converts into a fluorescent compound called resorufin, so the signal tracks metabolic activity. On December 8, Sam ran two parallel assays on Pacific oysters about 10 millimeters long during acute heat stress.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The two assays differed in plate format. One used six well plates with 10 milliliters of resazurin per well, and the other used twelve well plates with 4 milliliters. What was Sam trying to learn from that setup?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sam wanted to probe the linear range of the signal and the effect of the ratio of oyster to volume. The analysis came out on December 15. Shell size did not differ significantly between the two formats, so the oysters were comparable."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Yet the oysters in 4 milliliters gave about 1.9 to 2.5 times more fluorescence than the same sized oysters in 10 milliliters. That closely tracks the dilution factor, since 10 divided by 4 is 2.5. So the smaller volume concentrated the signal."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The practical conclusion in Sam's post is that raw relative fluorescence units, or RFU, should never be compared across different assay volumes. The same goes for fold change or area measures. Sam recommends converting to molar amounts or keeping volume constant."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "This matters beyond one experiment because the lab is building a shared resazurin protocol across several groups. If one group uses cups and another uses plates, their numbers could differ for reasons unrelated to the oysters."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "There is published context here. Huffmyer and colleagues, including several Roberts Lab members, published a 2026 paper validating resazurin as a high throughput proxy for metabolic rate in Pacific and Eastern oysters. It correlated strongly with oxygen consumption and could detect metabolic depression that predicted mortality."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "According to the digest, that paper does not address volume or dilution effects, so Sam's result fills a methodological gap. Did the analysis settle the question of linear range?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "It did not. Sam saw no flattening of the signal up to about 3,700 RFU, and an apparent ceiling around 8,900 to 9,300 RFU at 48 hours. The true linear range is still undetermined, and Sam recommends a dilution series experiment to pin it down."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The setup post also carried a caveat. The intended temperature was 36 degrees Celsius, but the measured blank wells stayed between 26.7 and 31.5 degrees. My guess is this does not affect the volume comparison, but it matters for reading these data as a heat stress result."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Steven also ran resazurin this week, on Texas oysters in two size classes. Seed oysters of 1 to 2 millimeters went into a 96 well plate, and adults of 20 to 40 millimeters went into individual cups. Readings were taken over one to three hours."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "How did the two size classes compare over time? I would have guessed the small seed would show signal fastest, but that is only a guess."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Seed signal did rise above the blanks within an hour, and it began saturating by two to three hours. Adult signal rose more slowly. The exception was one adult cup whose fluorescence spiked tenfold by two hours."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Steven flagged that cup for follow up and listed possible explanations, including gaping, fouling, or shell damage. So the cause is not known yet."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Steven's notes for next time include adding a time zero blank for adults and tracking which cup maps to which plate column. The notes also suggest reading seed only out to two hours to avoid saturation."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That tracking point connects to another of Sam's posts. At Steven's request, Sam and Eliza pilot tested the cross lab predictive phenotyping resazurin protocol to find pain points before wider adoption."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Their list of concerns was extensive. It covered general clarity, datasheet field definitions, reagent and working solution tables, plate reader file naming, upload instructions, and field sheet wording. They also found a concept called the node file confusing."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The day after that review, Steven's run independently surfaced the same kind of tracking gap. Sam and Eliza plan to discuss their notes with Ariana and Steven before editing the repository. Ariana Huffmyer also posted on December 8 about whether resazurin readings correlate with field performance."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Heat stress also showed up at the cellular level this week. Christina Zhang compared hemocytes, the circulating immune cells of oysters, from oysters at room temperature with those from oysters held at 36 degrees Celsius for two hours.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Christina's readout was mitochondrial membrane potential. When mitochondria depolarize, they lose that potential, which is generally a sign of cellular stress. What did the comparison show?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hemolymph was sampled once from each room temperature oyster and twice from each heat exposed oyster. The heat exposed oysters had a higher proportion of cells with depolarized mitochondria. They also showed more cell death."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "This is the first applied use of the MitoPotential kit that Christina piloted in a system check post in November. Does the digest give sample sizes or percentages for the result?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The digest does not report those numbers, so the result is directional for now. It does share a 36 degree target with Sam's resazurin work. Pairing a whole animal metabolic readout with a cell level mitochondrial readout could be useful, though no post proposes that."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "A 2026 study by Kladchenko and colleagues measured the same readout in Pacific oyster hemocytes under infestation by a boring sponge. Infection raised reactive oxygen species without changing mitochondrial membrane potential. That suggests heat produces a distinct depolarization signature rather than a generic stress response."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace Crandall spent the week on the multispecies sea star wasting disease project. The three species are the sunflower sea star Pycnopodia helianthoides, Pisaster ochraceus, and Dermasterias imbricata.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace reran the analyses of differentially expressed genes, or DEGs, along with enrichment analyses. Which comparisons were included, and did the species respond similarly?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "There were six comparisons per species. Four were statistical models, namely combined, controlled for day, contrast, and interaction. The other two compared control and exposed animals at Day 6 and at Day 12, with low count genes filtered out."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The results varied widely. The Pycnopodia interaction model produced 4,058 DEGs but only 4 enriched terms, while Dermasterias at Day 6 produced zero DEGs. Which comparisons gave the clearest signal?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Day 12 control versus exposed, along with the day controlled and interaction models, generally gave the most significant enrichment. Grace's follow up work this week focused on the Day 12 gene lists."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Part of that follow up involved orthogroups, which are sets of genes from different species descended from a common ancestral gene. They let you compare species on shared terms. What did the rerun confirm?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace reran the OrthoFinder code and confirmed 18,383 total orthogroups, with 12,547 shared across all three species. Those numbers are unchanged from an analysis about six months ago, and only the Venn diagram was resized for readability."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace then assigned GO Slim categories to the Day 12 gene lists. The updated figures show proportions for orthogroups unique to each species, relative to the shared set."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace also made new lollipop plots of significantly enriched biological processes for each species at Day 12. They show gene ratio for each term, with color indicating the corrected p value. A combined three species plot was attempted, but Grace flagged doubts about its validity."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The concern is that each species has its own enrichment background, built from its own gene count matrix. Placing them on one plot could imply a direct comparison that the statistics may not support."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Next steps are fixing the paper figures, double checking gene and annotation numbers, and finishing the discussion section. Planned figure changes include larger text, species photo insets, and possibly one multi panel figure."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "There is related published work from Grace. Crandall and collaborators published a 2026 paper comparing juvenile and adult Pycnopodia challenged with wasting disease tissue. They found a largely shared core response, with age related differences concentrated in development, signaling, and metabolism genes."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "The digest suggests that susceptibility differences, whether by age or by species, may trace to specific subsets of genes rather than broad immune differences. A second 2026 paper, by McCracken and colleagues, studied wild Pycnopodia during an outbreak in southeast Alaska."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That study found elevated complement and immune regulatory gene expression in exposed animals before visible disease, with microbial shifts that included Vibrio. It suggests that time since exposure shapes the response. That may be relevant to why Day 6 and Day 12 look so different here."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Two more connections tie into this project. In November, Steven screened public sequence data from these three species for Vibrio pectenicida. This week Sam logged receipt of a Vibrio pectenicida culture, strain FHCF 3, from the United States Geological Survey, acquired by Steven."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "The culture thawed during transport, and it is now stored in the lab's minus 80 degree freezer. Also, Samuel Slutz analyzed gene counts for Dermasterias and Pycnopodia in November. The digest suggests checking that both efforts use consistent gene models."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "A few shorter items to finish. Steven posted an inventory of raw sequence data on gannet, the lab's storage server. As of December 17, it held 261 datasets across eight active projects, totaling about 19.6 terabytes.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Most of that is public data mirrored from international sequence archives, covering Pacific oyster, Eastern oyster, herring, eelgrass, and lake trout. There are also in house lake trout PacBio HiFi genomes and Atlantic salmon methylation libraries. Did Steven flag any problems?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "A few datasets were still mirroring or failing checks, including a Norway eelgrass accession that failed on both archives. The post also explains that gannet holds reads and results, while computing happens on Hyak and raven."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Steven also published notes on Grace's September El Niño pilot, which held two tanks of oysters at mismatched temperature and salinity targets. Steven recommends rerunning at lower setpoints such as 18, 20, and 22 degrees Celsius. That would help separate temperature, salinity, and starvation as causes of mortality."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "In the tank room, Jesse Lowe did mortality checks, a full water change on the right blue tank, feeding, and water chemistry. Most production tanks were in acceptable ranges. The water chemistry trial tank showed elevated ammonia and nitrite, nitrate above 200, and zero alkalinity."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "That points to degraded water quality in the trial tank, not in the production tanks. Christina also spent two hours measuring lengths for the first half of the Westcott 9 oyster set, with the rest presumably to follow."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "To sum up, Sam showed that assay volume can drive resazurin readings, and the protocol review and Steven's Texas run both point to tracking details that need work. Christina found that heat depolarizes mitochondria in hemocytes. Grace is moving the sea star paper toward final figures.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Thanks to everyone who posted in their notebooks this week. This has been This Week in FTR, and we will be back next week with more from the lab."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 10794,
+    "output_tokens": 13172
+  }
+}

@@ -80,6 +80,26 @@
         "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e04-es.mp3",
         "minutes": 11.5
       }
+    },
+    {
+      "season": 10,
+      "episode": 5,
+      "title": "TWIF S10E05 - When Well Volume Changes the Resazurin Readout",
+      "digest": "full-lab-digest-2026-12-21-7d.md",
+      "published": "2026-12-23",
+      "status": "publish",
+      "post_url": "https://genefish.wordpress.com/2026/12/23/twif-s10e05-when-well-volume-changes-the-resazurin-readout/",
+      "post_id": 10288,
+      "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e05.mp3",
+      "minutes": 14.3,
+      "spanish": {
+        "title": "TWIF S10E05 (Espa\u00f1ol) - Resazurina: el volumen del pocillo manda",
+        "status": "publish",
+        "post_url": "https://genefish.wordpress.com/2026/12/23/twif-s10e05-espanol-resazurina-el-volumen-del-pocillo-manda/",
+        "post_id": 10289,
+        "audio_url": "https://genefish.wordpress.com/wp-content/uploads/2026/12/twif-s10e05-es.mp3",
+        "minutes": 14.3
+      }
     }
   ]
 }

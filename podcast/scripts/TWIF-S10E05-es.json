@@ -1,0 +1,222 @@
+{
+  "episode_title": "Resazurina: el volumen del pocillo manda",
+  "description": "Sam White descubre que el volumen del ensayo, y no el tamaño de las ostras, explicó una gran diferencia en la fluorescencia de resazurina, mientras Steven Roberts aplica el ensayo en ostras de Texas y una revisión del protocolo detecta vacíos en el registro. Christina Zhang muestra que el estrés térmico despolariza las mitocondrias en hemocitos de ostra, y Grace Crandall empuja el análisis multiespecie de la enfermedad de desgaste de las estrellas de mar hacia sus figuras finales.",
+  "show_notes": [
+    "Métodos del ensayo de resazurina: una comparación de formato de placa y volumen, una corrida con ostras semilla y adultas de Texas, y una revisión piloto del protocolo de fenotipado predictivo entre laboratorios. Cuadernos de Sam White y Steven Roberts, con Eliza y un post relacionado de Ariana Huffmyer.",
+    "El estrés térmico a treinta y seis grados Celsius aumenta la despolarización mitocondrial y la muerte celular en hemocitos de ostra, en el primer uso aplicado del kit MitoPotential. Christina Zhang en el blog genefish.",
+    "Análisis multiespecie de la enfermedad de desgaste de las estrellas de mar en Pycnopodia, Pisaster y Dermasterias, con nuevas corridas de las figuras de expresión génica, enriquecimiento y ortogrupos. Cuaderno de Grace Crandall, con vínculos a Steven Roberts y Sam White sobre Vibrio pectenicida.",
+    "Noticias breves: el inventario de datos de secuencias en gannet y las notas del piloto de El Niño de Steven Roberts, la química del agua de la sala de estanques de Jesse Lowe, y las mediciones de Westcott nueve de Christina Zhang."
+  ],
+  "segments": [
+    {
+      "speaker": "HOST_A",
+      "text": "Esta semana, Sam White mostró que el volumen de líquido en un pocillo de resazurina cambió las lecturas de fluorescencia entre uno coma nueve y dos coma cinco veces, incluso con ostras del mismo tamaño. Ese resultado importa harto para cualquiera que compare ostras con este ensayo. Les damos la bienvenida a This Week in efe te erre, la edición en español. Yo soy Maya."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y yo soy Theo. Esta semana vemos el trabajo con resazurina de Sam y de Steven, un resultado de estrés térmico en células de la sangre de las ostras de parte de Christina Zhang, y el análisis de Grace Crandall sobre la enfermedad de desgaste de las estrellas de mar, que va encaminado a convertirse en un artículo científico."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Partamos con la resazurina. La resazurina es un colorante que el tejido vivo convierte en un compuesto fluorescente llamado resorufina, así que la señal sigue la actividad metabólica. El ocho de diciembre, Sam corrió dos ensayos en paralelo con ostras del Pacífico de unos diez milímetros de largo, durante un estrés térmico agudo.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Los dos ensayos se diferenciaban en el formato de placa. Uno usó placas de seis pocillos con diez mililitros de resazurina por pocillo, y el otro, placas de doce pocillos con cuatro mililitros. ¿Qué quería averiguar Sam con ese diseño?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Sam quería explorar el rango lineal de la señal y el efecto de la proporción entre ostra y volumen. El análisis salió el quince de diciembre. El tamaño de la concha no difirió significativamente entre los dos formatos, así que las ostras eran comparables."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Y aun así, las ostras en cuatro mililitros dieron entre uno coma nueve y dos coma cinco veces más fluorescencia que ostras del mismo tamaño en diez mililitros. Eso sigue de cerca el factor de dilución, porque diez dividido por cuatro da dos coma cinco. O sea, el volumen más chico concentró la señal."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La conclusión práctica del post de Sam es que las unidades relativas de fluorescencia en bruto, o erre efe u, nunca deberían compararse entre volúmenes de ensayo distintos. Lo mismo vale para el cambio en número de veces o las medidas de área. Sam recomienda convertir a cantidades molares o mantener el volumen constante."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Esto importa más allá de un solo experimento, porque el laboratorio está armando un protocolo de resazurina compartido entre varios grupos. Si un grupo usa vasos y otro usa placas, sus números podrían diferir por razones que no tienen nada que ver con las ostras."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hay contexto publicado sobre esto. Huffmyer y colegas, incluyendo a varios integrantes del Roberts Lab, publicaron un artículo en dos mil veintiséis que valida la resazurina como un indicador de alto rendimiento de la tasa metabólica en ostras del Pacífico y ostras del Este. Se correlacionó fuertemente con el consumo de oxígeno y pudo detectar una depresión metabólica que predecía la mortalidad."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Según el resumen semanal, ese artículo no aborda los efectos del volumen ni de la dilución, así que el resultado de Sam llena un vacío metodológico. ¿Y el análisis resolvió lo del rango lineal?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "No, todavía no. Sam no vio que la señal se aplanara hasta unos tres mil setecientos erre efe u, y vio un techo aparente de entre ocho mil novecientos y nueve mil trescientos erre efe u a las cuarenta y ocho horas. El rango lineal real sigue sin determinarse, y Sam recomienda un experimento con una serie de diluciones para precisarlo."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El post del montaje también traía una advertencia. La temperatura buscada era de treinta y seis grados Celsius, pero los pocillos blancos medidos se mantuvieron entre veintiséis coma siete y treinta y uno coma cinco grados. Mi impresión es que esto no afecta la comparación de volúmenes, pero sí importa si uno quiere leer estos datos como un resultado de estrés térmico."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Steven también corrió resazurina esta semana, con ostras de Texas de dos clases de tamaño. Las ostras semilla, de uno a dos milímetros, fueron a una placa de noventa y seis pocillos, y las adultas, de veinte a cuarenta milímetros, a vasos individuales. Las lecturas se tomaron durante una a tres horas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "¿Cómo se compararon las dos clases de tamaño en el tiempo? Yo habría apostado a que las semillas chicas mostraban señal más rápido, pero es pura intuición no más."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La señal de las semillas sí subió por encima de los blancos dentro de una hora, y empezó a saturarse a las dos o tres horas. La señal de las adultas subió más lento. La excepción fue un vaso de una ostra adulta cuya fluorescencia se disparó diez veces a las dos horas."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Steven marcó ese vaso para hacerle seguimiento y anotó posibles explicaciones, como que la ostra estuviera entreabierta, incrustaciones o daño en la concha. O sea, la causa todavía no se sabe."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Entre las notas de Steven para la próxima vez está agregar un blanco a tiempo cero para las adultas y registrar qué vaso corresponde a qué columna de la placa. Las notas también sugieren leer las semillas solo hasta las dos horas, para evitar la saturación."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ese punto del registro se conecta con otro post de Sam. A pedido de Steven, Sam y Eliza hicieron una prueba piloto del protocolo de resazurina de fenotipado predictivo entre laboratorios, para encontrar los puntos problemáticos antes de que se adopte más ampliamente."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La lista de inquietudes fue larga. Abarcó la claridad general, las definiciones de los campos de la planilla de datos, las tablas de reactivos y soluciones de trabajo, cómo nombrar los archivos del lector de placas, las instrucciones para subir datos y la redacción de las hojas de terreno. También encontraron confuso un concepto llamado node file."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Al día siguiente de esa revisión, la corrida de Steven, por su cuenta, sacó a la luz el mismo tipo de vacío en el registro. Sam y Eliza planean conversar sus notas con Ariana y Steven antes de editar el repositorio. Ariana Huffmyer además publicó el ocho de diciembre sobre si las lecturas de resazurina se correlacionan con el desempeño en terreno."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El estrés térmico también apareció a nivel celular esta semana. Christina Zhang comparó hemocitos, que son las células inmunes circulantes de las ostras, de ostras a temperatura ambiente con los de ostras mantenidas a treinta y seis grados Celsius por dos horas.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Lo que midió Christina fue el potencial de membrana mitocondrial. Cuando las mitocondrias se despolarizan, pierden ese potencial, lo que en general es señal de estrés celular. ¿Qué mostró la comparación?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La hemolinfa se muestreó una vez de cada ostra a temperatura ambiente y dos veces de cada ostra expuesta al calor. Las ostras expuestas al calor tuvieron una mayor proporción de células con mitocondrias despolarizadas. También mostraron más muerte celular."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Este es el primer uso aplicado del kit MitoPotential, que Christina puso a prueba en un post de verificación del sistema en noviembre. ¿El resumen da tamaños de muestra o porcentajes para el resultado?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El resumen no reporta esos números, así que por ahora el resultado solo marca una tendencia. Sí comparte el objetivo de treinta y seis grados con el trabajo de resazurina de Sam. Juntar una medición metabólica del animal completo con una medición mitocondrial a nivel celular podría ser útil, aunque ningún post lo propone."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Un estudio de dos mil veintiséis de Kladchenko y colegas midió lo mismo en hemocitos de ostra del Pacífico bajo infestación por una esponja perforadora. La infección aumentó las especies reactivas de oxígeno sin cambiar el potencial de membrana mitocondrial. Eso sugiere que el calor produce una firma de despolarización propia, más que una respuesta de estrés genérica."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace Crandall pasó la semana trabajando en el proyecto multiespecie sobre la enfermedad de desgaste de las estrellas de mar. Las tres especies son la estrella girasol, Pycnopodia helianthoides, Pisaster ochraceus y Dermasterias imbricata.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Grace volvió a correr los análisis de genes diferencialmente expresados, o de e ge, junto con los análisis de enriquecimiento. ¿Qué comparaciones se incluyeron, y respondieron parecido las especies?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hubo seis comparaciones por especie. Cuatro eran modelos estadísticos: el combinado, el controlado por día, el de contraste y el de interacción. Las otras dos compararon animales control y expuestos en el día seis y en el día doce, filtrando los genes con pocos conteos."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Los resultados variaron harto. El modelo de interacción de Pycnopodia produjo cuatro mil cincuenta y ocho de e ge, pero solo cuatro términos enriquecidos, mientras que Dermasterias en el día seis produjo cero de e ge. ¿Qué comparaciones dieron la señal más clara?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "La comparación control versus expuestos del día doce, junto con los modelos controlado por día y de interacción, en general dieron el enriquecimiento más significativo. El trabajo de seguimiento de Grace esta semana se centró en las listas de genes del día doce."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Parte de ese seguimiento tuvo que ver con los ortogrupos, que son conjuntos de genes de distintas especies que descienden de un gen ancestral común. Permiten comparar especies en términos compartidos. ¿Qué confirmó la nueva corrida?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace volvió a correr el código de OrthoFinder y confirmó dieciocho mil trescientos ochenta y tres ortogrupos en total, con doce mil quinientos cuarenta y siete compartidos por las tres especies. Esos números no cambiaron respecto de un análisis de hace unos seis meses, y solo se ajustó el tamaño del diagrama de Venn para que se leyera mejor."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Después, Grace asignó categorías ge o Slim a las listas de genes del día doce. Las figuras actualizadas muestran proporciones para los ortogrupos exclusivos de cada especie, en relación con el conjunto compartido."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Grace también hizo nuevos gráficos de tipo lollipop con los procesos biológicos significativamente enriquecidos para cada especie en el día doce. Muestran la razón de genes para cada término, y el color indica el valor pe corregido. Se intentó un gráfico combinado de las tres especies, pero Grace dejó anotadas sus dudas sobre su validez."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El problema es que cada especie tiene su propio fondo de enriquecimiento, construido a partir de su propia matriz de conteos de genes. Ponerlas en un mismo gráfico podría dar a entender una comparación directa que la estadística quizás no respalda."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Los próximos pasos son arreglar las figuras del artículo, revisar dos veces los números de genes y de anotaciones, y terminar la sección de discusión. Los cambios planeados en las figuras incluyen texto más grande, fotos insertadas de cada especie y, posiblemente, una sola figura de varios paneles."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Hay trabajo publicado relacionado de Grace. Crandall y colaboradores publicaron un artículo en dos mil veintiséis que compara Pycnopodia juveniles y adultas desafiadas con tejido afectado por la enfermedad de desgaste. Encontraron una respuesta central mayormente compartida, con diferencias asociadas a la edad concentradas en genes de desarrollo, señalización y metabolismo."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "El resumen sugiere que las diferencias de susceptibilidad, ya sea por edad o por especie, podrían deberse a subconjuntos específicos de genes más que a diferencias inmunes amplias. Un segundo artículo de dos mil veintiséis, de McCracken y colegas, estudió Pycnopodia silvestres durante un brote en el sudeste de Alaska."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Ese estudio encontró mayor expresión de genes del complemento y de regulación inmune en animales expuestos antes de que la enfermedad fuera visible, con cambios microbianos que incluían a Vibrio. Sugiere que el tiempo transcurrido desde la exposición moldea la respuesta. Eso podría ayudar a entender por qué el día seis y el día doce se ven tan distintos acá."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Hay dos conexiones más con este proyecto. En noviembre, Steven revisó datos de secuencias públicos de estas tres especies buscando Vibrio pectenicida. Y esta semana Sam registró la llegada de un cultivo de Vibrio pectenicida, cepa efe hache ce efe tres, del Servicio Geológico de los Estados Unidos, conseguido por Steven."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "El cultivo se descongeló durante el transporte, y ahora está guardado en el congelador de menos ochenta grados del laboratorio. Además, Samuel Slutz analizó conteos de genes de Dermasterias y Pycnopodia en noviembre. El resumen sugiere verificar que ambos trabajos usen modelos génicos consistentes."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Para cerrar, algunas noticias más cortas. Steven publicó un inventario de los datos de secuencias crudos en gannet, el servidor de almacenamiento del laboratorio. Al diecisiete de diciembre, tenía doscientos sesenta y un conjuntos de datos repartidos en ocho proyectos activos, con un total de unos diecinueve coma seis terabytes.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "La mayor parte son datos públicos copiados desde archivos internacionales de secuencias, de ostra del Pacífico, ostra del Este, arenque, pasto marino y trucha de lago. También hay genomas PacBio HiFi propios de trucha de lago y bibliotecas de metilación de salmón del Atlántico. ¿Steven marcó algún problema?"
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "Algunos conjuntos de datos todavía se estaban copiando o no pasaban las verificaciones, incluido un número de acceso de pasto marino de Noruega que falló en ambos archivos. El post también explica que gannet guarda las lecturas y los resultados, mientras que el cómputo se hace en Hyak y en raven."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Steven también publicó notas sobre el piloto de El Niño que hizo Grace en septiembre, donde se mantuvieron dos estanques de ostras con objetivos de temperatura y salinidad que no calzaban. Steven recomienda repetirlo con valores de consigna más bajos, como dieciocho, veinte y veintidós grados Celsius. Eso ayudaría a separar la temperatura, la salinidad y la inanición como causas de mortalidad."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "En la sala de estanques, Jesse Lowe hizo revisiones de mortalidad, un cambio completo de agua en el estanque azul de la derecha, alimentación y mediciones de química del agua. La mayoría de los estanques de producción estaban en rangos aceptables. El estanque de prueba de química del agua mostró amoníaco y nitrito elevados, nitrato sobre doscientos y alcalinidad en cero."
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Eso apunta a una calidad de agua deteriorada en el estanque de prueba, no en los de producción. Christina además pasó dos horas midiendo largos de la primera mitad del lote de ostras Westcott nueve, y el resto, se supone, vendrá después."
+    },
+    {
+      "speaker": "HOST_A",
+      "text": "En resumen: Sam mostró que el volumen del ensayo puede determinar las lecturas de resazurina, y tanto la revisión del protocolo como la corrida de Steven con ostras de Texas apuntan a detalles de registro que hay que mejorar. Christina encontró que el calor despolariza las mitocondrias de los hemocitos. Y Grace está llevando el artículo de las estrellas de mar hacia sus figuras finales.",
+      "new_story": true
+    },
+    {
+      "speaker": "HOST_B",
+      "text": "Gracias a todas las personas que publicaron en sus cuadernos de laboratorio esta semana. Esto fue This Week in efe te erre, y volvemos la próxima semana con más novedades del laboratorio."
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "usage": {
+    "input_tokens": 7133,
+    "output_tokens": 16158
+  }
+}
